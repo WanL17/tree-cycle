@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d1dxixorrn5ss"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_4npm0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
+albedo_color = Color(0, 0.58431375, 0, 1)
+uv1_scale = Vector3(3, 3, 3)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4npm0"]
+
+[node name="Road" type="MeshInstance3D" unique_id=1396042187]
+transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, 0, 0, 0)
+mesh = SubResource("BoxMesh_4npm0")
+surface_material_override/0 = SubResource("StandardMaterial3D_h2yge")
+
+[node name="Road Hitbox" type="StaticBody3D" parent="." unique_id=1673659345]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Road Hitbox" unique_id=1055501674]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -4.66241, 0)
+shape = SubResource("BoxShape3D_4npm0")
