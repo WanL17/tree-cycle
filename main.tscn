@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://de23n888shdkd"]
 
 [ext_resource type="PackedScene" uid="uid://blrufirhhn2l8" path="res://scenes/Road.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://qkwh762s8ist" path="res://scripts/main.gd" id="1_h2yge"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
@@ -19,6 +20,40 @@ sky = SubResource("Sky_ig7tw")
 glow_enabled = true
 
 [node name="Main" type="Node3D" unique_id=835085584]
+script = ExtResource("1_h2yge")
+main_scene = ExtResource("1_ig7tw")
+
+[node name="MenuLayer" type="CanvasLayer" parent="." unique_id=308265903]
+
+[node name="Menu" type="Control" parent="MenuLayer" unique_id=882774394]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Join" type="Button" parent="MenuLayer/Menu" unique_id=2080160161]
+layout_mode = 0
+offset_left = 368.0
+offset_top = 387.0
+offset_right = 744.0
+offset_bottom = 488.0
+text = "Join"
+
+[node name="Host" type="Button" parent="MenuLayer/Menu" unique_id=683299097]
+layout_mode = 0
+offset_left = 362.0
+offset_top = 69.0
+offset_right = 738.0
+offset_bottom = 170.0
+text = "Host"
+
+[node name="Label" type="Label" parent="MenuLayer/Menu" unique_id=1329027970]
+layout_mode = 0
+offset_left = 193.81677
+offset_top = 210.16241
+offset_right = 910.0
+offset_bottom = 316.0
+text = "TODO: refaire le menu"
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=563902333]
 environment = SubResource("Environment_0xm2m")
@@ -28,7 +63,11 @@ transform = Transform3D(-0.7771459, 0.62932044, 2.750847e-08, 0, -4.371139e-08, 
 shadow_enabled = true
 
 [node name="Road" parent="." unique_id=1396042187 instance=ExtResource("1_0xm2m")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5708008, 0, 7.214306)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.20477295, 0, 7.214306)
 
-[node name="ProtoController" parent="." unique_id=1300083558 instance=ExtResource("1_ig7tw")]
-transform = Transform3D(-0.5, 0, -7.54979e-08, 0, 0.5, 0, 7.54979e-08, 0, -0.5, -0.84513855, 1.0963135, -17.34866)
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=1490298655]
+_spawnable_scenes = PackedStringArray("uid://bs72ogkvdd7d6")
+spawn_path = NodePath("..")
+
+[connection signal="pressed" from="MenuLayer/Menu/Join" to="." method="_on_join_pressed"]
+[connection signal="pressed" from="MenuLayer/Menu/Host" to="." method="_on_host_pressed"]

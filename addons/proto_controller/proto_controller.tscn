@@ -9,6 +9,11 @@ albedo_color = Color(0.91806, 0.575202, 0.222449, 1)
 [sub_resource type="BoxShape3D" id="BoxShape3D_4npm0"]
 size = Vector3(2.960266, 6.2445774, 11.248276)
 
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_wr06p"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+
 [node name="ProtoController" type="CharacterBody3D" unique_id=1469363307]
 script = ExtResource("1_ucva2")
 
@@ -27,3 +32,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 
 [node name="Main Camera" type="Camera3D" parent="Head" unique_id=1500104579]
 transform = Transform3D(0.1823913, 0, 0.98322606, 0, 1, 0, -0.98322606, 0, 0.1823913, 10.847, 1.412, 4.48071)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=153741269]
+replication_config = SubResource("SceneReplicationConfig_wr06p")
