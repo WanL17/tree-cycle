@@ -3,6 +3,8 @@
 # Intended for rapid prototyping of first-person games.
 # Happy prototyping!
 
+# Anything modified for the gamejam means is preceded by GJ:
+
 extends CharacterBody3D
 
 ## Can we move around?
@@ -60,8 +62,11 @@ func _ready() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	# Mouse capturing
-	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
-		capture_mouse()
+	# GJ: remove anything "mouse" related
+	
+	#if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+	#	capture_mouse()
+	
 	if Input.is_key_pressed(KEY_ESCAPE):
 		release_mouse()
 	
@@ -144,7 +149,8 @@ func disable_freefly():
 
 func capture_mouse():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-	mouse_captured = true
+	# GJ: We do not need to capture the mouse
+	mouse_captured = false
 
 
 func release_mouse():
