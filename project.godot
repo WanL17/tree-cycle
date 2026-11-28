@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Global="*uid://wxdby42v0xn"
+global="*uid://wxdby42v0xn"
 
 [display]
 

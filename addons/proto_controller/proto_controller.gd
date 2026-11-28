@@ -77,7 +77,6 @@ func _physics_process(delta: float) -> void:
 	# Apply gravity to velocity
 	if has_gravity:
 		if not is_on_floor():
-			print_debug("not on floor")
 			velocity += get_gravity() * delta
 
 	move_speed = base_speed
@@ -95,10 +94,6 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = 0
 		velocity.y = 0
-		
-	if Input.is_action_pressed(input_jump):
-		position.y += 10
-	print_debug(position.y)
 	# Use velocity to actually move
 	move_and_slide()
 

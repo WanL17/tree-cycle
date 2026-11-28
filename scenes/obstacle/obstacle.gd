@@ -11,4 +11,6 @@ func _process(delta: float) -> void:
 
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if (body == player) :
+		body.position =  global.base_position
 		print("ahhhh almost almost")
+		global.nb_of_deaths += 1

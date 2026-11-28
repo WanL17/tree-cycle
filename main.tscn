@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://b7trqrmmav2ff" path="res://scripts/main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://damwatr3llxhx" path="res://assets/sky/sky.jpg" id="2_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b7p1vsww1kjne" path="res://scenes/obstacle/obstacle.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://d1dxixorrn5ss" path="res://scenes/grass.tscn" id="4_1bvp3"]
 [ext_resource type="ArrayMesh" uid="uid://d3y82lip42ty6" path="res://assets/trees/tree1.tres" id="5_lquwl"]
 
@@ -50,7 +51,6 @@ shadow_enabled = true
 
 [node name="ProtoController" parent="." unique_id=1300083558 instance=ExtResource("1_ig7tw")]
 transform = Transform3D(-0.5, 0, -7.54979e-08, 0, 0.5, 0, 7.54979e-08, 0, -0.5, -0.84513855, 1.4983606, -224.38371)
-motion_mode = 1
 
 [node name="Road" parent="." unique_id=1396042187 instance=ExtResource("1_0xm2m")]
 transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
@@ -60,3 +60,7 @@ transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 [node name="Tree1" type="MeshInstance3D" parent="." unique_id=1481966819]
 transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -201.13176)
 mesh = ExtResource("5_lquwl")
+
+[node name="Obstacle" parent="." unique_id=1042127329 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.6258135, 7.0689926, -191.66548)
+player = NodePath("../ProtoController")
