@@ -27,3 +27,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 
 [node name="Main Camera" type="Camera3D" parent="Head" unique_id=1500104579]
 transform = Transform3D(0.1823913, 0, 0.98322606, 0, 1, 0, -0.98322606, 0, 0.1823913, 10.847, 1.412, 4.48071)
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://de23n888shdkd"]
 
 [ext_resource type="PackedScene" uid="uid://blrufirhhn2l8" path="res://scenes/Road.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b7trqrmmav2ff" path="res://scripts/main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7dm0k"]
@@ -19,6 +20,7 @@ sky = SubResource("Sky_ig7tw")
 glow_enabled = true
 
 [node name="Main" type="Node3D" unique_id=835085584]
+script = ExtResource("1_1bvp3")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=563902333]
 environment = SubResource("Environment_0xm2m")
