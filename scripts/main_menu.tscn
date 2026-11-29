@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bjb6hprt5uv26"]
+
+[ext_resource type="Script" uid="uid://26yoxoeq77jx" path="res://scripts/main_menu.gd" id="1_brnl1"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_brnl1"]
+font_size = 70
+
+[node name="MainMenu" type="Control" unique_id=1302819282]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_brnl1")
+
+[node name="Play" type="Button" parent="." unique_id=739878497]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 239.0
+offset_right = 776.0
+offset_bottom = 339.0
+text = "Play"
+
+[node name="Quit" type="Button" parent="." unique_id=320280452]
+layout_mode = 0
+offset_left = 376.0
+offset_top = 385.0
+offset_right = 776.0
+offset_bottom = 485.0
+text = "Quit"
+
+[node name="Game Title" type="Label" parent="." unique_id=1945020792]
+layout_mode = 0
+offset_left = 405.0
+offset_top = 34.0
+offset_right = 765.0
+offset_bottom = 241.0
+text = "Tree-cycle"
+label_settings = SubResource("LabelSettings_brnl1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
