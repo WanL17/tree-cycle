@@ -44,7 +44,7 @@ func _physics_process(delta: float) -> void:
 			var node: Node = body
 			print(str(node.get_path()))
 			if str(node.get_path()).contains("LongObstacle") == true:
-				drown_sound.play()s
+				drown_sound.play()
 			elif str(node.get_path()).contains("Ground") == true:
 				fall_sound.play()
 			else :
