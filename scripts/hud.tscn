@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ced4ibmga0v2f"]
+
+[ext_resource type="Script" uid="uid://bstemkm5qo5si" path="res://scripts/hud.gd" id="1_rlpwx"]
+[ext_resource type="Texture2D" uid="uid://dfngxvef6qtoh" path="res://assets/skull.png" id="1_yw0i7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lgns8"]
+font_size = 30
+
+[node name="Control" type="Control" unique_id=1057242337]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=2078029211]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 53.0
+offset_right = 186.0
+offset_bottom = 95.0
+text = "0"
+label_settings = SubResource("LabelSettings_lgns8")
+script = ExtResource("1_rlpwx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=455984088]
+position = Vector2(89, 76)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_yw0i7")

@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://de23n888shdkd"]
 
-[ext_resource type="PackedScene" uid="uid://blrufirhhn2l8" path="res://scenes/Road.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://blrufirhhn2l8" path="res://scenes/terrain/Road.tscn" id="1_0xm2m"]
 [ext_resource type="Script" uid="uid://b7trqrmmav2ff" path="res://scripts/main.gd" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://addons/proto_controller/proto_controller.tscn" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://damwatr3llxhx" path="res://assets/sky/sky.jpg" id="2_7mycd"]
 [ext_resource type="PackedScene" uid="uid://b7p1vsww1kjne" path="res://scenes/obstacle/obstacle.tscn" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://d1dxixorrn5ss" path="res://scenes/grass.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://d1dxixorrn5ss" path="res://scenes/terrain/grass.tscn" id="4_1bvp3"]
 [ext_resource type="ArrayMesh" uid="uid://d3y82lip42ty6" path="res://assets/trees/tree1.tres" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ced4ibmga0v2f" path="res://scripts/hud.tscn" id="8_5vw27"]
+[ext_resource type="ArrayMesh" uid="uid://ovo8totc8rs1" path="res://assets/rocks/rock2.tres" id="8_kek77"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
 code = "
@@ -61,6 +63,12 @@ transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -201.13176)
 mesh = ExtResource("5_lquwl")
 
-[node name="Obstacle" parent="." unique_id=1042127329 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
+[node name="Obstacle" parent="." unique_id=1042127329 node_paths=PackedStringArray("player", "node") instance=ExtResource("3_h2yge")]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.6258135, 7.0689926, -191.66548)
 player = NodePath("../ProtoController")
+new_mesh = ExtResource("8_kek77")
+node = NodePath(".")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=18249617]
+
+[node name="Control" parent="CanvasLayer" unique_id=1057242337 instance=ExtResource("8_5vw27")]

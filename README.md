@@ -8,4 +8,4 @@
 - [ ] Menu
 - [ ] Sounds
 - [ ] Find a good Title
-- [ ] Create and add obstacles (script + meshes)
+- [x] Create and add obstacles (script + meshes)
