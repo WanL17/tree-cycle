@@ -1,10 +1,10 @@
-# Shitpots Jam (temporary)
+# Shitpost Jam (temporary)
 
 ## ToDo
 
-- [ ] Level Design (route + environment)
-- [ ] Players controls (scripts)
-- [ ] Multiplayer system (HostJoin and/or local)
+- [ ] Level Design (route + environment) *WIP*
+- [ ] Players controls (scripts) *WIP*
+- [x] Multiplayer system (only local)
 - [ ] Menu
 - [ ] Sounds
 - [ ] Find a good Title
