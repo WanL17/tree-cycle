@@ -10,17 +10,17 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	
-	var input_dir := Input.get_vector("left", "right", "up", "down")
+	var throttle_dir := Input.get_axis("down", "up")
+	var rotate_dir := Input.get_axis("right", "left")
 	
-	rotate_y(input_dir.x * delta)
-	
-	var direction := (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-	if direction:
-		velocity.x = direction.x * SPEED
-		velocity.z = direction.z * SPEED
+	if throttle_dir != 0:
+		if throttle_dir > 0:
+			rotate_y(rotate_dir * delta)
+		else:
+			rotate_y(rotate_dir * delta * (-1))
+		velocity = -transform.basis.z * SPEED * throttle_dir
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
-		velocity.z = move_toward(velocity.z, 0, SPEED)
+		velocity = Vector3(0, 0, 0)
 	
 	move_and_slide()
 	for index in get_slide_collision_count():
