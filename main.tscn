@@ -73,12 +73,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 6.820215, 0.011413574, 0.0072374
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -371.1222)
 
 [node name="CollisionShape3D" parent="Road/Invisible Start Hitbox" index="0" unique_id=532980684]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00982666, 4.4026184, -308.47318)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01, 4.403, 200)
 
 [node name="Environment" parent="." unique_id=2016856468 instance=ExtResource("4_kek77")]
 
+[node name="Environment2" parent="." unique_id=230517789 instance=ExtResource("4_kek77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 450)
+
 [node name="Ground" parent="." unique_id=803731825 instance=ExtResource("4_1bvp3")]
-transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, -5.2765656, 0, -0.050186157)
+transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, -5.386936, -0.49943542, -0.62345886)
 
 [node name="Obstacle" parent="." unique_id=1042127329 instance=ExtResource("3_h2yge")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 13.831198, 9.125862, -197.03152)
@@ -93,7 +96,6 @@ transform = Transform3D(0.04525712, 0, -2.3145578, 0, 2.315, 0, 2.3145578, 0, 0.
 transform = Transform3D(-0.017301567, 0, -3.528958, 0, 3.5290005, 0, 3.528958, 0, -0.017301567, 4.7346706, -0.22811617, -94.64289)
 
 [node name="ProtoController" parent="." unique_id=1469363307 instance=ExtResource("1_ig7tw")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.920414, -210.34668)
-visible = false
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.92, -235)
 
 [editable path="Road"]

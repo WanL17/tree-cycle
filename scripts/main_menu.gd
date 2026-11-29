@@ -1,6 +1,5 @@
 extends Control
 
-
 @export var player: CharacterBody3D
 @export var hud: Control
 
