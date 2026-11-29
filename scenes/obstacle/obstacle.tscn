@@ -11,7 +11,9 @@ points = PackedVector3Array(-0.44641414, -0.32542068, -0.452615, -0.42492014, -0
 transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.0752335, 0.47756958, 1.383997)
 mesh = ExtResource("2_1ys07")
 
-[node name="RigidBody3D" type="RigidBody3D" parent="MeshInstance3D" unique_id=1981916348 groups=["obstacle"]]
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1238092239 groups=["obstacle"]]
+transform = Transform3D(0.33333334, 0, 0, 0, 0.33333334, 0, 0, 0, 0.33333334, -0.35841116, -0.15918986, -0.46133232)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/RigidBody3D" unique_id=1586638011]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1586638011]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.0752335, 0.47756958, 1.383997)
 shape = SubResource("ConvexPolygonShape3D_1ys07")

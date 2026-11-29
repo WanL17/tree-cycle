@@ -95,9 +95,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00982666, 4.4026184, -308.
 
 [node name="Environment" parent="." unique_id=2016856468 instance=ExtResource("4_kek77")]
 
-[node name="Ground" parent="." unique_id=803731825 node_paths=PackedStringArray("player") instance=ExtResource("4_1bvp3")]
+[node name="Ground" parent="." unique_id=803731825 instance=ExtResource("4_1bvp3")]
 transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, -5.2765656, 0, -0.050186157)
-player = NodePath("../ProtoController")
 
 [node name="Obstacle" parent="." unique_id=1042127329 instance=ExtResource("3_h2yge")]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 13.831198, 9.125862, -197.03152)
