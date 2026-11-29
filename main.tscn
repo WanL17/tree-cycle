@@ -84,7 +84,7 @@ transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
 player = NodePath("../ProtoController")
 
 [node name="Tree1" type="MeshInstance3D" parent="." unique_id=1481966819]
-transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -201.13176)
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -198.0783)
 mesh = ExtResource("5_lquwl")
 
 [node name="Obstacle" parent="." unique_id=1042127329 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
