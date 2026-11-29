@@ -27,7 +27,7 @@ func _physics_process(delta: float) -> void:
 		var collision := get_slide_collision(index)
 		var body := collision.get_collider()
 		
-		print("Collided with: ", body.name)
+		#print("Collided with: ", body.name)
 		
 		if body.is_in_group("obstacle"):
 			position = global.base_position
