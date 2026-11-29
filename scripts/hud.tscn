@@ -12,7 +12,7 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Label" type="Label" parent="." unique_id=2078029211]
+[node name="Death_Counter" type="Label" parent="." unique_id=2078029211]
 layout_mode = 0
 offset_left = 146.0
 offset_top = 53.0
