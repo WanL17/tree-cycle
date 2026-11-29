@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 
-const SPEED = 8.0
+const SPEED = 20.0
 const JUMP_VELOCITY = 4.5
 
 
@@ -15,9 +15,9 @@ func _physics_process(delta: float) -> void:
 	
 	if throttle_dir != 0:
 		if throttle_dir > 0:
-			rotate_y(rotate_dir * delta)
+			rotate_y(rotate_dir * delta * abs(throttle_dir))
 		else:
-			rotate_y(rotate_dir * delta * (-1))
+			rotate_y(rotate_dir * delta * abs(throttle_dir) * (-1))
 		var current_y = velocity.y 
 		velocity = -transform.basis.z * SPEED * throttle_dir
 		velocity.y = current_y
