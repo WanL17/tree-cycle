@@ -11,8 +11,9 @@
 [ext_resource type="PackedScene" uid="uid://ogmprv7y5gbm" path="res://scenes/menu/Victory.tscn" id="5_dg77c"]
 [ext_resource type="PackedScene" uid="uid://cidvdbuv67k70" path="res://scenes/obstacle/LongObstacle.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://ced4ibmga0v2f" path="res://scripts/hud.tscn" id="8_5vw27"]
-[ext_resource type="PackedScene" uid="uid://cjxlxkfr345nq" path="res://scenes/victory.tscn" id="11_efxa6"]
 [ext_resource type="ArrayMesh" uid="uid://ovo8totc8rs1" path="res://assets/rocks/rock2.tres" id="9_efxa6"]
+[ext_resource type="PackedScene" uid="uid://cjxlxkfr345nq" path="res://scenes/victory.tscn" id="11_efxa6"]
+[ext_resource type="AudioStream" uid="uid://b6v0i4n4ncm6a" path="res://assets/music.mp3" id="14_w48qg"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
 code = "
@@ -127,6 +128,10 @@ victory_control = NodePath("../VictoryLayer/Victory")
 
 [node name="Victory" parent="." unique_id=267131185 instance=ExtResource("11_efxa6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, -13.429681)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=425542036]
+stream = ExtResource("14_w48qg")
+autoplay = true
 
 [editable path="Road"]
 [editable path="Obstacle"]
