@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://d1dxixorrn5ss" path="res://scenes/terrain/grass.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cjet7fdmemhe4" path="res://scenes/terrain/environment.tscn" id="4_kek77"]
 [ext_resource type="PackedScene" uid="uid://ced4ibmga0v2f" path="res://scripts/hud.tscn" id="8_5vw27"]
-[ext_resource type="ArrayMesh" uid="uid://ovo8totc8rs1" path="res://assets/rocks/rock2.tres" id="8_kek77"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
 code = "
@@ -100,22 +99,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00982666, 4.4026184, -308.
 transform = Transform3D(1000, 0, 0, 0, 1, 0, 0, 0, 1000, -5.2765656, 0, -0.050186157)
 player = NodePath("../ProtoController")
 
-[node name="Obstacle" parent="." unique_id=1042127329 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 25.054928, 14.264141, -192.1268)
-player = NodePath("../ProtoController")
-new_mesh = ExtResource("8_kek77")
+[node name="Obstacle" parent="." unique_id=1042127329 instance=ExtResource("3_h2yge")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 13.831198, 9.125862, -197.03152)
 
-[node name="Obstacle2" parent="." unique_id=332178915 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
-transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 26.870647, 27.997667, -165.82748)
-player = NodePath("../ProtoController")
-new_mesh = ExtResource("8_kek77")
+[node name="Obstacle2" parent="." unique_id=332178915 instance=ExtResource("3_h2yge")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 3.0535812, 18.316364, -166.01357)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=18249617]
 
 [node name="Control" parent="CanvasLayer" unique_id=1057242337 instance=ExtResource("8_5vw27")]
 
 [node name="ProtoController" parent="." unique_id=1469363307 instance=ExtResource("1_ig7tw")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, -210.34668)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.920414, -210.34668)
 visible = false
 
 [connection signal="pressed" from="MenuLayer/Control/Play" to="." method="_on_join_pressed"]

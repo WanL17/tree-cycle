@@ -1,16 +1,17 @@
 [gd_scene format=3 uid="uid://b7p1vsww1kjne"]
 
-[ext_resource type="Script" uid="uid://d2stsox7a7u8" path="res://scenes/obstacle/obstacle.gd" id="1_f7iuw"]
 [ext_resource type="ArrayMesh" uid="uid://ovo8totc8rs1" path="res://assets/rocks/rock2.tres" id="2_1ys07"]
 
-[node name="Obstacle" type="Node3D" unique_id=1042127329 node_paths=PackedStringArray("node")]
-script = ExtResource("1_f7iuw")
-node = NodePath(".")
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_1ys07"]
+points = PackedVector3Array(-0.44641414, -0.32542068, -0.452615, -0.42492014, -0.25859278, -0.43968397, -0.355485, -0.468291, -0.31839013, -0.42469293, -0.46783784, -0.40028664, -0.67871296, -0.35273188, -0.44069105, -0.50312555, -0.16339621, -0.41281483, -0.50489783, -0.15965, -0.39355928, -0.37357086, -0.31363818, -0.36866403, -0.3599383, -0.46817017, -0.23395576, -0.49812698, -0.46690127, -0.055781513, -0.7484662, -0.46530008, -0.39859474, -0.8077678, -0.33671978, -0.3154897, -0.7679607, -0.24889486, -0.33450356, -0.6799853, -0.20542046, -0.40834334, -0.6094595, -0.16397023, -0.40471783, -0.600871, -0.16315454, -0.40520123, -0.7098861, -0.2382604, -0.2059184, -0.53284454, -0.24019393, -0.15951172, -0.46572694, -0.19626638, -0.2752867, -0.37738797, -0.30490702, -0.31847072, -0.5191666, -0.44001302, -0.046153754, -0.54334164, -0.4451792, -0.04107803, -0.54638624, -0.46650854, -0.04393816, -0.81603825, -0.4646052, -0.24430864, -0.819719, -0.46466562, -0.3312003, -0.767779, -0.24783745, -0.32543975, -0.7781397, -0.26590395, -0.32846102, -0.81158495, -0.42170483, -0.22859804, -0.73806, -0.37584373, -0.11467612, -0.7279265, -0.21868333, -0.26855934, -0.5827851, -0.4167199, -0.045912057, -0.5377523, -0.36838147, -0.06907511, -0.6994799, -0.46533027, -0.074070275, -0.73447007, -0.38415188, -0.1078279, -0.7409228, -0.38007334, -0.11640829, -0.70297885, -0.4250583, -0.07056558)
 
-[node name="Area3D" type="Area3D" parent="." unique_id=587497468]
+[node name="Obstacle" type="Node3D" unique_id=1042127329]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D" unique_id=18863818]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 0, 0)
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=18863818]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 1.0752335, 0.47756958, 1.383997)
 mesh = ExtResource("2_1ys07")
 
-[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]
+[node name="RigidBody3D" type="RigidBody3D" parent="MeshInstance3D" unique_id=1981916348 groups=["obstacle"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/RigidBody3D" unique_id=1586638011]
+shape = SubResource("ConvexPolygonShape3D_1ys07")
