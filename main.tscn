@@ -19,6 +19,7 @@
 [ext_resource type="AudioStream" uid="uid://bxokp1cka2pbt" path="res://assets/sounds/Plouf.mp3" id="17_cegan"]
 [ext_resource type="AudioStream" uid="uid://cn1xcrkq6dki8" path="res://assets/sounds/Falling.mp3" id="18_82xsv"]
 [ext_resource type="PackedScene" uid="uid://cau3xdjavknms" path="res://scenes/obstacle/watermelon_obstacle.tscn" id="19_cegan"]
+[ext_resource type="PackedScene" uid="uid://dyr4n3jyut10a" path="res://scenes/obstacle/banana_obstacle.tscn" id="20_82xsv"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
 code = "
@@ -78,7 +79,7 @@ transform = Transform3D(-0.7771459, 0.62932044, 2.750847e-08, 0, -4.371139e-08, 
 shadow_enabled = true
 
 [node name="Road" parent="." unique_id=1396042187 instance=ExtResource("1_0xm2m")]
-transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.21053635, -133.87271)
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 2, 0, -0.21053635, -133.87271)
 
 [node name="Road Hitbox" parent="Road" index="0" unique_id=1673659345]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, -4.8864574, 0, 0, 0)
@@ -138,7 +139,7 @@ drown_sound = NodePath("../DrownSound")
 hit_sound = NodePath("../HitSound")
 
 [node name="Victory" parent="." unique_id=267131185 instance=ExtResource("11_efxa6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, -28.99591)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, 26.656982)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=425542036]
 stream = ExtResource("14_w48qg")
@@ -158,6 +159,12 @@ stream = ExtResource("18_82xsv")
 
 [node name="Obstacle3" parent="." unique_id=527144806 instance=ExtResource("19_cegan")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -10.744121, -0.68169093, -62.37633)
+
+[node name="Obstacle4" parent="." unique_id=1340523936 instance=ExtResource("20_82xsv")]
+transform = Transform3D(-0.017805543, 0.58573043, 0.8103103, 0.012867578, 0.8105059, -0.58558905, -0.99975866, 0, -0.02196843, -9.383368, 1.772027, -14.801844)
+
+[node name="Obstacle5" parent="." unique_id=1380256396 instance=ExtResource("20_82xsv")]
+transform = Transform3D(-0.3260748, -0.55022216, -0.7687202, 0.01286755, 0.81050605, -0.5855891, 0.9452564, -0.2008374, -0.2572054, 18.368637, 1.772027, -44.27909)
 
 [editable path="Road"]
 [editable path="Obstacle"]
