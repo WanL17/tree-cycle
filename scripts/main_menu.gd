@@ -1,18 +1,12 @@
 extends Control
 
 @export var player: CharacterBody3D
-@export var hud: Control
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	hud.hide()
 	player.hide()
 
-func _process(delta: float) -> void:
-	pass
-
 func _on_play_pressed() -> void:
-	hud.show()
+	global.player_reset(player)
 	player.show()
 	self.hide()
 

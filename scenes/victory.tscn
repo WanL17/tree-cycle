@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cjxlxkfr345nq"]
+
+[ext_resource type="Texture2D" uid="uid://dn78ho2lvusso" path="res://assets/maillot jaune.png" id="1_le47n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4npm0"]
+size = Vector3(10.991699, 12.849976, 10.755249)
+
+[node name="Victory" type="Node3D" unique_id=267131185]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1535552164 groups=["victory"]]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
+
+[node name="Sprite3D" type="Sprite3D" parent="StaticBody3D" unique_id=1635662195]
+billboard = 1
+texture = ExtResource("1_le47n")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1547757638]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.053955168, 0.3092652, -0.039367676)
+shape = SubResource("BoxShape3D_4npm0")

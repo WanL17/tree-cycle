@@ -4,6 +4,8 @@ extends CharacterBody3D
 const SPEED = 20.0
 const JUMP_VELOCITY = 4.5
 
+@export var victory_control: Control
+
 
 func _physics_process(delta: float) -> void:
 	## Add the gravity.
@@ -29,12 +31,14 @@ func _physics_process(delta: float) -> void:
 		var collision := get_slide_collision(index)
 		var body := collision.get_collider()
 		
-		#print("Collided with: ", body.name)
+		#if body.name != "Road Hitbox":
+			#print("Collided with: ", body.name, str(body.get_groups()))
 		
 		if body.is_in_group("obstacle"):
-			position = global.base_position
-			velocity = Vector3(0, 0, 0)
-			rotation = Vector3(0, deg_to_rad(180), 0)
+			global.player_reset(self)
 			
 			print("ahhhh almost almost")
 			global.nb_of_deaths += 1
+
+		if body.is_in_group("victory"):
+			victory_control.show()
