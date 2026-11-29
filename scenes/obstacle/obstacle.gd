@@ -9,12 +9,13 @@ func _ready() -> void:
 	for area: Node in node.get_children():
 		if area is Area3D:
 			for child: Node in area.get_children():
-				print(child.get_class())
 				if child is MeshInstance3D:
-					meshInstance = child
-					meshInstance.mesh = new_mesh
-					child = meshInstance
-					print(meshInstance.mesh.resource_name)
+					child.mesh = new_mesh
+					var col := CollisionShape3D.new()
+					col.shape = new_mesh.create_convex_shape()
+					col.transform = child.transform
+					area.add_child(col)
+
 func _process(delta: float) -> void:
 	pass
 
