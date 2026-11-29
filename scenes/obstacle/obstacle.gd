@@ -5,16 +5,13 @@ extends Node3D
 @export var node: Node3D
 
 func _ready() -> void:
-	var meshInstance: MeshInstance3D
-	for area: Node in node.get_children():
-		if area is Area3D:
-			for child: Node in area.get_children():
-				if child is MeshInstance3D:
-					child.mesh = new_mesh
-					var col := CollisionShape3D.new()
-					col.shape = new_mesh.create_convex_shape()
-					col.transform = child.transform
-					area.add_child(col)
+	var area = node.get_children(0)[0]
+	var meshInstance: MeshInstance3D = area.get_children()[0]
+	meshInstance.mesh = new_mesh
+	var col := CollisionShape3D.new()
+	col.shape = new_mesh.create_convex_shape()
+	col.transform = meshInstance.transform
+	area.add_child(col)
 
 func _process(delta: float) -> void:
 	pass
