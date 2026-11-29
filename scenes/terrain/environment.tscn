@@ -1,0 +1,2873 @@
+[gd_scene format=3 uid="uid://cjet7fdmemhe4"]
+
+[ext_resource type="ArrayMesh" uid="uid://d3y82lip42ty6" path="res://assets/trees/tree1.tres" id="1_lptf4"]
+
+[node name="Environment" type="Node3D" unique_id=2016856468]
+
+[node name="Tree1" type="MeshInstance3D" parent="." unique_id=1493088807]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -198.0783)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree4" type="MeshInstance3D" parent="." unique_id=1149854823]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -186.83017)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree5" type="MeshInstance3D" parent="." unique_id=203673521]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -192.53644)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree6" type="MeshInstance3D" parent="." unique_id=1268923387]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -202.22835)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree7" type="MeshInstance3D" parent="." unique_id=1231057441]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 31.04831, 0.49998623, -233.29948)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree8" type="MeshInstance3D" parent="." unique_id=258423976]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree9" type="MeshInstance3D" parent="." unique_id=1062470308]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree2" type="MeshInstance3D" parent="." unique_id=320789654]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 16.166576, 0.49998623, -227.56575)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree3" type="MeshInstance3D" parent="." unique_id=2041088842]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -209.29797)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree10" type="MeshInstance3D" parent="." unique_id=2135085659]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 18.537704, 0.49998623, -147.49333)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree11" type="MeshInstance3D" parent="." unique_id=433360279]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -133.14156)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree12" type="MeshInstance3D" parent="." unique_id=727455944]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -138.84782)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree13" type="MeshInstance3D" parent="." unique_id=209730157]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -148.53973)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree14" type="MeshInstance3D" parent="." unique_id=1944655800]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -179.66106)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree15" type="MeshInstance3D" parent="." unique_id=2001890110]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree16" type="MeshInstance3D" parent="." unique_id=907473776]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree17" type="MeshInstance3D" parent="." unique_id=306600850]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 16.166576, 0.49998623, -173.87714)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree18" type="MeshInstance3D" parent="." unique_id=593054534]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -155.60936)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree19" type="MeshInstance3D" parent="." unique_id=633940072]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 18.537704, 0.49998623, -90.642654)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree20" type="MeshInstance3D" parent="." unique_id=819609092]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -76.29088)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree21" type="MeshInstance3D" parent="." unique_id=418978767]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -81.99715)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree22" type="MeshInstance3D" parent="." unique_id=136476014]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -91.68906)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree23" type="MeshInstance3D" parent="." unique_id=1429943197]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -122.81038)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree24" type="MeshInstance3D" parent="." unique_id=319929679]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree25" type="MeshInstance3D" parent="." unique_id=1489097671]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree26" type="MeshInstance3D" parent="." unique_id=513450246]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 15.6046715, 0.49998623, -117.076645)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree27" type="MeshInstance3D" parent="." unique_id=988811654]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -98.75868)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree28" type="MeshInstance3D" parent="." unique_id=2062607261]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -36.211105)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree29" type="MeshInstance3D" parent="." unique_id=403155105]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.84116, 0.49998623, -21.85933)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree30" type="MeshInstance3D" parent="." unique_id=421264059]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 36.132164, 0.49998623, -27.565598)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree31" type="MeshInstance3D" parent="." unique_id=168916092]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 53.145798, 0.49998623, -37.257507)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree32" type="MeshInstance3D" parent="." unique_id=2116757971]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -68.429016)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree33" type="MeshInstance3D" parent="." unique_id=1542032792]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree34" type="MeshInstance3D" parent="." unique_id=2028200280]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree35" type="MeshInstance3D" parent="." unique_id=907435501]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 15.6046715, 0.49998623, -62.695282)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree36" type="MeshInstance3D" parent="." unique_id=829762239]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -44.37732)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree37" type="MeshInstance3D" parent="." unique_id=1362482325]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 60.350693, 0.49998623, -201.13176)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree38" type="MeshInstance3D" parent="." unique_id=1889240459]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -186.83017)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree39" type="MeshInstance3D" parent="." unique_id=1464671128]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -192.53644)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree40" type="MeshInstance3D" parent="." unique_id=541018359]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -202.22835)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree41" type="MeshInstance3D" parent="." unique_id=1987876575]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 72.29939, 0.49998623, -233.29948)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree42" type="MeshInstance3D" parent="." unique_id=1010442829]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree43" type="MeshInstance3D" parent="." unique_id=1553103972]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree44" type="MeshInstance3D" parent="." unique_id=458463186]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 57.41766, 0.49998623, -227.56575)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree45" type="MeshInstance3D" parent="." unique_id=284341525]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -209.29797)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree46" type="MeshInstance3D" parent="." unique_id=1836659451]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 59.788788, 0.49998623, -147.49333)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree47" type="MeshInstance3D" parent="." unique_id=159984372]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -133.14156)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree48" type="MeshInstance3D" parent="." unique_id=1661336745]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -138.84782)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree49" type="MeshInstance3D" parent="." unique_id=2089612590]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -148.53973)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree50" type="MeshInstance3D" parent="." unique_id=1338534255]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -179.66106)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree51" type="MeshInstance3D" parent="." unique_id=1041421942]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree52" type="MeshInstance3D" parent="." unique_id=1338667500]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree53" type="MeshInstance3D" parent="." unique_id=1559050417]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 57.41766, 0.49998623, -173.87714)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree54" type="MeshInstance3D" parent="." unique_id=899390227]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -155.60936)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree55" type="MeshInstance3D" parent="." unique_id=1089958648]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 59.788788, 0.49998623, -90.642654)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree56" type="MeshInstance3D" parent="." unique_id=1346825105]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -76.29088)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree57" type="MeshInstance3D" parent="." unique_id=83447337]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -81.99715)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree58" type="MeshInstance3D" parent="." unique_id=2122652243]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -91.68906)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree59" type="MeshInstance3D" parent="." unique_id=169911190]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -122.81038)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree60" type="MeshInstance3D" parent="." unique_id=915253167]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree61" type="MeshInstance3D" parent="." unique_id=1614847248]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree62" type="MeshInstance3D" parent="." unique_id=2034159793]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 56.855755, 0.49998623, -117.076645)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree63" type="MeshInstance3D" parent="." unique_id=1621446177]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -98.75868)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree64" type="MeshInstance3D" parent="." unique_id=1762652309]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 60.350693, 0.49998623, -36.211105)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree65" type="MeshInstance3D" parent="." unique_id=1831438366]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 62.092243, 0.49998623, -21.85933)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree66" type="MeshInstance3D" parent="." unique_id=1589382672]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 77.38325, 0.49998623, -27.565598)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree67" type="MeshInstance3D" parent="." unique_id=1771849428]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 94.39688, 0.49998623, -37.257507)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree68" type="MeshInstance3D" parent="." unique_id=2109335771]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -68.429016)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree69" type="MeshInstance3D" parent="." unique_id=1922884964]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree70" type="MeshInstance3D" parent="." unique_id=420055657]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree71" type="MeshInstance3D" parent="." unique_id=1652560279]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 56.855755, 0.49998623, -62.695282)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree72" type="MeshInstance3D" parent="." unique_id=2081533284]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -44.37732)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree73" type="MeshInstance3D" parent="." unique_id=953099345]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.814156, 0.49998623, -201.13176)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree74" type="MeshInstance3D" parent="." unique_id=1394956488]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -186.83017)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree75" type="MeshInstance3D" parent="." unique_id=1741969843]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -192.53644)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree76" type="MeshInstance3D" parent="." unique_id=203843974]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -202.22835)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree77" type="MeshInstance3D" parent="." unique_id=1172600849]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.762856, 0.49998623, -233.29948)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree78" type="MeshInstance3D" parent="." unique_id=135942339]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree79" type="MeshInstance3D" parent="." unique_id=636541994]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree80" type="MeshInstance3D" parent="." unique_id=249486150]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.88112, 0.49998623, -227.56575)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree81" type="MeshInstance3D" parent="." unique_id=819682476]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -209.29797)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree82" type="MeshInstance3D" parent="." unique_id=1477315981]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.25225, 0.49998623, -147.49333)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree83" type="MeshInstance3D" parent="." unique_id=538994008]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -133.14156)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree84" type="MeshInstance3D" parent="." unique_id=570498771]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -138.84782)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree85" type="MeshInstance3D" parent="." unique_id=448164442]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -148.53973)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree86" type="MeshInstance3D" parent="." unique_id=1261060499]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -179.66106)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree87" type="MeshInstance3D" parent="." unique_id=423860884]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree88" type="MeshInstance3D" parent="." unique_id=1647650999]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree89" type="MeshInstance3D" parent="." unique_id=690359900]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.88112, 0.49998623, -173.87714)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree90" type="MeshInstance3D" parent="." unique_id=2146252685]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -155.60936)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree91" type="MeshInstance3D" parent="." unique_id=1795123854]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.25225, 0.49998623, -90.642654)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree92" type="MeshInstance3D" parent="." unique_id=953711665]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -76.29088)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree93" type="MeshInstance3D" parent="." unique_id=1435215686]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -81.99715)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree94" type="MeshInstance3D" parent="." unique_id=770492912]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -91.68906)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree95" type="MeshInstance3D" parent="." unique_id=438397306]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -122.81038)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree96" type="MeshInstance3D" parent="." unique_id=677694037]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree97" type="MeshInstance3D" parent="." unique_id=536692857]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree98" type="MeshInstance3D" parent="." unique_id=419873538]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.319214, 0.49998623, -117.076645)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree99" type="MeshInstance3D" parent="." unique_id=1357675502]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -98.75868)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree100" type="MeshInstance3D" parent="." unique_id=1977169806]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.814156, 0.49998623, -36.211105)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree101" type="MeshInstance3D" parent="." unique_id=567264644]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 105.55571, 0.49998623, -21.85933)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree102" type="MeshInstance3D" parent="." unique_id=1247444579]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.84671, 0.49998623, -27.565598)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree103" type="MeshInstance3D" parent="." unique_id=557755367]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.86035, 0.49998623, -37.257507)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree104" type="MeshInstance3D" parent="." unique_id=537810022]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -68.429016)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree105" type="MeshInstance3D" parent="." unique_id=1491385244]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree106" type="MeshInstance3D" parent="." unique_id=987585818]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree107" type="MeshInstance3D" parent="." unique_id=1721827529]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.319214, 0.49998623, -62.695282)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree108" type="MeshInstance3D" parent="." unique_id=1159591947]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -44.37732)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree109" type="MeshInstance3D" parent="." unique_id=503186971]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 146.01804, 0.49998623, -201.13176)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree110" type="MeshInstance3D" parent="." unique_id=1816813997]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -186.83017)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree111" type="MeshInstance3D" parent="." unique_id=1086535067]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -192.53644)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree112" type="MeshInstance3D" parent="." unique_id=650091538]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -202.22835)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree113" type="MeshInstance3D" parent="." unique_id=900664785]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.96674, 0.49998623, -233.29948)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree114" type="MeshInstance3D" parent="." unique_id=1365448212]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree115" type="MeshInstance3D" parent="." unique_id=555163202]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree116" type="MeshInstance3D" parent="." unique_id=159748619]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 143.085, 0.49998623, -227.56575)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree117" type="MeshInstance3D" parent="." unique_id=881141115]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -209.29797)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree118" type="MeshInstance3D" parent="." unique_id=148029735]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 145.45615, 0.49998623, -147.49333)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree119" type="MeshInstance3D" parent="." unique_id=531958345]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -133.14156)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree120" type="MeshInstance3D" parent="." unique_id=1284116348]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -138.84782)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree121" type="MeshInstance3D" parent="." unique_id=180783399]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -148.53973)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree122" type="MeshInstance3D" parent="." unique_id=1261119962]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -179.66106)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree123" type="MeshInstance3D" parent="." unique_id=691871733]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree124" type="MeshInstance3D" parent="." unique_id=1081935529]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree125" type="MeshInstance3D" parent="." unique_id=636114425]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 143.085, 0.49998623, -173.87714)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree126" type="MeshInstance3D" parent="." unique_id=453151461]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -155.60936)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree127" type="MeshInstance3D" parent="." unique_id=167090914]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 145.45615, 0.49998623, -90.642654)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree128" type="MeshInstance3D" parent="." unique_id=1152126731]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -76.29088)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree129" type="MeshInstance3D" parent="." unique_id=929368454]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -81.99715)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree130" type="MeshInstance3D" parent="." unique_id=1833123972]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -91.68906)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree131" type="MeshInstance3D" parent="." unique_id=397546798]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -122.81038)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree132" type="MeshInstance3D" parent="." unique_id=809627728]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree133" type="MeshInstance3D" parent="." unique_id=884670568]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree134" type="MeshInstance3D" parent="." unique_id=300105900]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 142.5231, 0.49998623, -117.076645)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree135" type="MeshInstance3D" parent="." unique_id=370649234]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -98.75868)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree136" type="MeshInstance3D" parent="." unique_id=895470544]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 146.01804, 0.49998623, -36.211105)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree137" type="MeshInstance3D" parent="." unique_id=1783766423]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.7596, 0.49998623, -21.85933)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree138" type="MeshInstance3D" parent="." unique_id=1530026833]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 163.0506, 0.49998623, -27.565598)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree139" type="MeshInstance3D" parent="." unique_id=838411206]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 180.06424, 0.49998623, -37.257507)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree140" type="MeshInstance3D" parent="." unique_id=1272377821]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -68.429016)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree141" type="MeshInstance3D" parent="." unique_id=1189170466]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree142" type="MeshInstance3D" parent="." unique_id=634104432]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree143" type="MeshInstance3D" parent="." unique_id=501519430]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 142.5231, 0.49998623, -62.695282)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree144" type="MeshInstance3D" parent="." unique_id=353309987]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -44.37732)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree145" type="MeshInstance3D" parent="." unique_id=689104148]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.76694, 0.49998623, -201.13176)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree146" type="MeshInstance3D" parent="." unique_id=777800924]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -186.83017)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree147" type="MeshInstance3D" parent="." unique_id=1303202288]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -192.53644)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree148" type="MeshInstance3D" parent="." unique_id=444139010]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -202.22835)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree149" type="MeshInstance3D" parent="." unique_id=1783308587]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.71564, 0.49998623, -233.29948)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree150" type="MeshInstance3D" parent="." unique_id=1522172170]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree151" type="MeshInstance3D" parent="." unique_id=372058196]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -219.30032)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree152" type="MeshInstance3D" parent="." unique_id=293841300]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.83391, 0.49998623, -227.56575)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree153" type="MeshInstance3D" parent="." unique_id=142018264]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -209.29797)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree154" type="MeshInstance3D" parent="." unique_id=1998472489]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.20505, 0.49998623, -147.49333)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree155" type="MeshInstance3D" parent="." unique_id=2146680268]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -133.14156)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree156" type="MeshInstance3D" parent="." unique_id=944460556]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -138.84782)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree157" type="MeshInstance3D" parent="." unique_id=1248970158]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -148.53973)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree158" type="MeshInstance3D" parent="." unique_id=829144993]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -179.66106)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree159" type="MeshInstance3D" parent="." unique_id=1790070531]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree160" type="MeshInstance3D" parent="." unique_id=569257571]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -165.61171)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree161" type="MeshInstance3D" parent="." unique_id=1914363798]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.83391, 0.49998623, -173.87714)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree162" type="MeshInstance3D" parent="." unique_id=1056697771]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -155.60936)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree163" type="MeshInstance3D" parent="." unique_id=1419386066]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.20505, 0.49998623, -90.642654)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree164" type="MeshInstance3D" parent="." unique_id=1051236028]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -76.29088)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree165" type="MeshInstance3D" parent="." unique_id=1637092957]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -81.99715)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree166" type="MeshInstance3D" parent="." unique_id=1222877726]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -91.68906)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree167" type="MeshInstance3D" parent="." unique_id=460724235]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -122.81038)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree168" type="MeshInstance3D" parent="." unique_id=567042884]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree169" type="MeshInstance3D" parent="." unique_id=1946880031]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -108.76103)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree170" type="MeshInstance3D" parent="." unique_id=1038696778]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.272, 0.49998623, -117.076645)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree171" type="MeshInstance3D" parent="." unique_id=1901146232]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -98.75868)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree172" type="MeshInstance3D" parent="." unique_id=1686164400]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.76694, 0.49998623, -36.211105)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree173" type="MeshInstance3D" parent="." unique_id=731873315]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 191.5085, 0.49998623, -21.85933)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree174" type="MeshInstance3D" parent="." unique_id=782442694]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.7995, 0.49998623, -27.565598)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree175" type="MeshInstance3D" parent="." unique_id=821430374]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.81314, 0.49998623, -37.257507)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree176" type="MeshInstance3D" parent="." unique_id=319809999]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -68.429016)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree177" type="MeshInstance3D" parent="." unique_id=2127209612]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree178" type="MeshInstance3D" parent="." unique_id=1177057736]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -54.37967)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree179" type="MeshInstance3D" parent="." unique_id=1857841808]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.272, 0.49998623, -62.695282)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree180" type="MeshInstance3D" parent="." unique_id=835977599]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -44.37732)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree181" type="MeshInstance3D" parent="." unique_id=1553663980]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree182" type="MeshInstance3D" parent="." unique_id=1276375615]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree183" type="MeshInstance3D" parent="." unique_id=120681451]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree184" type="MeshInstance3D" parent="." unique_id=1638616372]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree185" type="MeshInstance3D" parent="." unique_id=1009686889]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 31.04831, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree186" type="MeshInstance3D" parent="." unique_id=565804408]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree187" type="MeshInstance3D" parent="." unique_id=202848522]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree188" type="MeshInstance3D" parent="." unique_id=662075455]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 16.166576, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree189" type="MeshInstance3D" parent="." unique_id=744193147]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree190" type="MeshInstance3D" parent="." unique_id=1064812592]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 18.537704, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree191" type="MeshInstance3D" parent="." unique_id=1805781334]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree192" type="MeshInstance3D" parent="." unique_id=935553693]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree193" type="MeshInstance3D" parent="." unique_id=83075257]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree194" type="MeshInstance3D" parent="." unique_id=1657855847]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree195" type="MeshInstance3D" parent="." unique_id=1948039163]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree196" type="MeshInstance3D" parent="." unique_id=966762783]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree197" type="MeshInstance3D" parent="." unique_id=1480416183]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree198" type="MeshInstance3D" parent="." unique_id=968540850]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 18.537704, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree199" type="MeshInstance3D" parent="." unique_id=1276435656]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.279255, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree200" type="MeshInstance3D" parent="." unique_id=410095273]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 35.57026, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree201" type="MeshInstance3D" parent="." unique_id=1980986497]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 52.583893, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree202" type="MeshInstance3D" parent="." unique_id=1497275741]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree203" type="MeshInstance3D" parent="." unique_id=806114728]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree204" type="MeshInstance3D" parent="." unique_id=1556062622]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree205" type="MeshInstance3D" parent="." unique_id=1458812960]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 15.6046715, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree206" type="MeshInstance3D" parent="." unique_id=1148878242]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree207" type="MeshInstance3D" parent="." unique_id=2059435376]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 19.09961, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree208" type="MeshInstance3D" parent="." unique_id=2013161715]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 20.84116, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree209" type="MeshInstance3D" parent="." unique_id=1712940586]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 36.132164, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree210" type="MeshInstance3D" parent="." unique_id=1150490587]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 53.145798, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree211" type="MeshInstance3D" parent="." unique_id=1071676909]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 30.486404, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree212" type="MeshInstance3D" parent="." unique_id=1565129848]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 47.20137, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree213" type="MeshInstance3D" parent="." unique_id=875479575]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 32.74997, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree214" type="MeshInstance3D" parent="." unique_id=1230074878]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 15.6046715, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree215" type="MeshInstance3D" parent="." unique_id=509610537]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 26.688572, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree216" type="MeshInstance3D" parent="." unique_id=1833798948]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 60.350693, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree217" type="MeshInstance3D" parent="." unique_id=2016466152]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree218" type="MeshInstance3D" parent="." unique_id=1197036908]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree219" type="MeshInstance3D" parent="." unique_id=279233188]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree220" type="MeshInstance3D" parent="." unique_id=1021579084]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 72.29939, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree221" type="MeshInstance3D" parent="." unique_id=1075579539]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree222" type="MeshInstance3D" parent="." unique_id=1866086292]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree223" type="MeshInstance3D" parent="." unique_id=2023778339]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 57.41766, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree224" type="MeshInstance3D" parent="." unique_id=1648996699]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree225" type="MeshInstance3D" parent="." unique_id=1579756153]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 59.788788, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree226" type="MeshInstance3D" parent="." unique_id=1167231917]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree227" type="MeshInstance3D" parent="." unique_id=1465651148]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree228" type="MeshInstance3D" parent="." unique_id=9556443]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree229" type="MeshInstance3D" parent="." unique_id=1045417988]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree230" type="MeshInstance3D" parent="." unique_id=1094218587]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree231" type="MeshInstance3D" parent="." unique_id=579984300]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree232" type="MeshInstance3D" parent="." unique_id=12560850]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 57.41766, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree233" type="MeshInstance3D" parent="." unique_id=320019308]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree234" type="MeshInstance3D" parent="." unique_id=424799933]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 59.788788, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree235" type="MeshInstance3D" parent="." unique_id=609964024]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 61.53034, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree236" type="MeshInstance3D" parent="." unique_id=1123603485]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 76.82134, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree237" type="MeshInstance3D" parent="." unique_id=1908484436]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 93.83498, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree238" type="MeshInstance3D" parent="." unique_id=856784303]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree239" type="MeshInstance3D" parent="." unique_id=2827950]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree240" type="MeshInstance3D" parent="." unique_id=766257259]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree241" type="MeshInstance3D" parent="." unique_id=224198060]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 56.855755, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree242" type="MeshInstance3D" parent="." unique_id=2103037532]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree243" type="MeshInstance3D" parent="." unique_id=1912021131]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 60.350693, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree244" type="MeshInstance3D" parent="." unique_id=1373968286]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 62.092243, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree245" type="MeshInstance3D" parent="." unique_id=650413204]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 77.38325, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree246" type="MeshInstance3D" parent="." unique_id=980349504]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 94.39688, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree247" type="MeshInstance3D" parent="." unique_id=2102742510]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 71.73749, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree248" type="MeshInstance3D" parent="." unique_id=1481228624]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 88.45245, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree249" type="MeshInstance3D" parent="." unique_id=2120114185]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 74.00105, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree250" type="MeshInstance3D" parent="." unique_id=840902342]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 56.855755, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree251" type="MeshInstance3D" parent="." unique_id=390210813]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 67.93965, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree252" type="MeshInstance3D" parent="." unique_id=931037451]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.814156, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree253" type="MeshInstance3D" parent="." unique_id=778658485]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree254" type="MeshInstance3D" parent="." unique_id=181444440]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree255" type="MeshInstance3D" parent="." unique_id=2127216352]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree256" type="MeshInstance3D" parent="." unique_id=2098910509]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.762856, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree257" type="MeshInstance3D" parent="." unique_id=1696948701]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree258" type="MeshInstance3D" parent="." unique_id=2022552471]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree259" type="MeshInstance3D" parent="." unique_id=1487387462]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.88112, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree260" type="MeshInstance3D" parent="." unique_id=48288789]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree261" type="MeshInstance3D" parent="." unique_id=2141744580]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.25225, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree262" type="MeshInstance3D" parent="." unique_id=2107166659]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree263" type="MeshInstance3D" parent="." unique_id=757944526]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree264" type="MeshInstance3D" parent="." unique_id=1696718446]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree265" type="MeshInstance3D" parent="." unique_id=542949057]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree266" type="MeshInstance3D" parent="." unique_id=1819551056]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree267" type="MeshInstance3D" parent="." unique_id=1366743042]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree268" type="MeshInstance3D" parent="." unique_id=889044065]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.88112, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree269" type="MeshInstance3D" parent="." unique_id=1347209360]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree270" type="MeshInstance3D" parent="." unique_id=834721310]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.25225, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree271" type="MeshInstance3D" parent="." unique_id=1190517912]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 104.993805, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree272" type="MeshInstance3D" parent="." unique_id=618311478]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.284805, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree273" type="MeshInstance3D" parent="." unique_id=1905735842]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.29843, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree274" type="MeshInstance3D" parent="." unique_id=1436533505]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree275" type="MeshInstance3D" parent="." unique_id=1436939208]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree276" type="MeshInstance3D" parent="." unique_id=618059339]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree277" type="MeshInstance3D" parent="." unique_id=454821991]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.319214, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree278" type="MeshInstance3D" parent="." unique_id=2057504454]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree279" type="MeshInstance3D" parent="." unique_id=602287409]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 103.814156, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree280" type="MeshInstance3D" parent="." unique_id=1051950469]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 105.55571, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree281" type="MeshInstance3D" parent="." unique_id=1653172692]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 120.84671, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree282" type="MeshInstance3D" parent="." unique_id=930082560]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 137.86035, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree283" type="MeshInstance3D" parent="." unique_id=848908915]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 115.20095, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree284" type="MeshInstance3D" parent="." unique_id=1887099124]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 131.91592, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree285" type="MeshInstance3D" parent="." unique_id=2017189344]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 117.464516, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree286" type="MeshInstance3D" parent="." unique_id=1407855117]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 100.319214, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree287" type="MeshInstance3D" parent="." unique_id=969369122]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 111.403114, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree288" type="MeshInstance3D" parent="." unique_id=436568208]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 146.01804, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree289" type="MeshInstance3D" parent="." unique_id=1037391819]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree290" type="MeshInstance3D" parent="." unique_id=2107320792]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree291" type="MeshInstance3D" parent="." unique_id=1306251796]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree292" type="MeshInstance3D" parent="." unique_id=1604787509]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.96674, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree293" type="MeshInstance3D" parent="." unique_id=190970977]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree294" type="MeshInstance3D" parent="." unique_id=1475495972]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree295" type="MeshInstance3D" parent="." unique_id=732604977]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 143.085, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree296" type="MeshInstance3D" parent="." unique_id=1303801244]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree297" type="MeshInstance3D" parent="." unique_id=1985445041]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 145.45615, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree298" type="MeshInstance3D" parent="." unique_id=1340933806]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree299" type="MeshInstance3D" parent="." unique_id=1551024397]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree300" type="MeshInstance3D" parent="." unique_id=1262076903]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree301" type="MeshInstance3D" parent="." unique_id=1647423057]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree302" type="MeshInstance3D" parent="." unique_id=1900264430]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree303" type="MeshInstance3D" parent="." unique_id=1972171327]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree304" type="MeshInstance3D" parent="." unique_id=1025916889]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 143.085, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree305" type="MeshInstance3D" parent="." unique_id=1898999686]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree306" type="MeshInstance3D" parent="." unique_id=401111961]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 145.45615, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree307" type="MeshInstance3D" parent="." unique_id=1868535034]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.1977, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree308" type="MeshInstance3D" parent="." unique_id=221843631]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 162.4887, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree309" type="MeshInstance3D" parent="." unique_id=495148640]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 179.50232, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree310" type="MeshInstance3D" parent="." unique_id=1444075719]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree311" type="MeshInstance3D" parent="." unique_id=139667975]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree312" type="MeshInstance3D" parent="." unique_id=671494150]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree313" type="MeshInstance3D" parent="." unique_id=679272892]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 142.5231, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree314" type="MeshInstance3D" parent="." unique_id=253656109]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree315" type="MeshInstance3D" parent="." unique_id=1978863015]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 146.01804, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree316" type="MeshInstance3D" parent="." unique_id=988366316]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 147.7596, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree317" type="MeshInstance3D" parent="." unique_id=254430734]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 163.0506, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree318" type="MeshInstance3D" parent="." unique_id=1883196835]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 180.06424, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree319" type="MeshInstance3D" parent="." unique_id=698857029]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 157.40485, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree320" type="MeshInstance3D" parent="." unique_id=446516029]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 174.11981, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree321" type="MeshInstance3D" parent="." unique_id=1445706577]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 159.6684, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree322" type="MeshInstance3D" parent="." unique_id=1083691649]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 142.5231, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree323" type="MeshInstance3D" parent="." unique_id=763266029]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 153.607, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree324" type="MeshInstance3D" parent="." unique_id=1960336914]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.76694, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree325" type="MeshInstance3D" parent="." unique_id=731266354]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree326" type="MeshInstance3D" parent="." unique_id=1099700410]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree327" type="MeshInstance3D" parent="." unique_id=1505435016]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree328" type="MeshInstance3D" parent="." unique_id=830143215]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.71564, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree329" type="MeshInstance3D" parent="." unique_id=323700805]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree330" type="MeshInstance3D" parent="." unique_id=2003100341]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree331" type="MeshInstance3D" parent="." unique_id=511360832]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.83391, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree332" type="MeshInstance3D" parent="." unique_id=1834268222]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree333" type="MeshInstance3D" parent="." unique_id=1574277766]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.20505, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree334" type="MeshInstance3D" parent="." unique_id=334300274]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree335" type="MeshInstance3D" parent="." unique_id=826462646]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree336" type="MeshInstance3D" parent="." unique_id=304457090]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree337" type="MeshInstance3D" parent="." unique_id=1844062688]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree338" type="MeshInstance3D" parent="." unique_id=449538781]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree339" type="MeshInstance3D" parent="." unique_id=1415510977]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree340" type="MeshInstance3D" parent="." unique_id=1866317701]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.83391, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree341" type="MeshInstance3D" parent="." unique_id=2138880554]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree342" type="MeshInstance3D" parent="." unique_id=1815472822]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.20505, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree343" type="MeshInstance3D" parent="." unique_id=957343789]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 190.9466, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree344" type="MeshInstance3D" parent="." unique_id=902986173]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.2376, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree345" type="MeshInstance3D" parent="." unique_id=254863495]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.25122, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree346" type="MeshInstance3D" parent="." unique_id=1766219959]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree347" type="MeshInstance3D" parent="." unique_id=347396397]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree348" type="MeshInstance3D" parent="." unique_id=1799510545]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree349" type="MeshInstance3D" parent="." unique_id=721761836]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.272, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree350" type="MeshInstance3D" parent="." unique_id=398367630]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree351" type="MeshInstance3D" parent="." unique_id=707551312]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 189.76694, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree352" type="MeshInstance3D" parent="." unique_id=439049400]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 191.5085, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree353" type="MeshInstance3D" parent="." unique_id=1273075232]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 206.7995, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree354" type="MeshInstance3D" parent="." unique_id=709518590]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 223.81314, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree355" type="MeshInstance3D" parent="." unique_id=1415007969]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 201.15375, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree356" type="MeshInstance3D" parent="." unique_id=415606101]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 217.86871, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree357" type="MeshInstance3D" parent="." unique_id=178115977]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 203.4173, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree358" type="MeshInstance3D" parent="." unique_id=856776130]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 186.272, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree359" type="MeshInstance3D" parent="." unique_id=317977677]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, 197.3559, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree360" type="MeshInstance3D" parent="." unique_id=565182794]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -222.85457, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree361" type="MeshInstance3D" parent="." unique_id=897656733]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree362" type="MeshInstance3D" parent="." unique_id=151709103]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree363" type="MeshInstance3D" parent="." unique_id=1239843944]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree364" type="MeshInstance3D" parent="." unique_id=666941359]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -210.90587, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree365" type="MeshInstance3D" parent="." unique_id=1268307392]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree366" type="MeshInstance3D" parent="." unique_id=883704947]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree367" type="MeshInstance3D" parent="." unique_id=984853170]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -225.7876, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree368" type="MeshInstance3D" parent="." unique_id=1909140517]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree369" type="MeshInstance3D" parent="." unique_id=489815987]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -223.41647, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree370" type="MeshInstance3D" parent="." unique_id=16801475]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree371" type="MeshInstance3D" parent="." unique_id=1044978030]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree372" type="MeshInstance3D" parent="." unique_id=691703408]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree373" type="MeshInstance3D" parent="." unique_id=2126596875]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree374" type="MeshInstance3D" parent="." unique_id=723666336]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree375" type="MeshInstance3D" parent="." unique_id=563118950]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree376" type="MeshInstance3D" parent="." unique_id=1177764657]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree377" type="MeshInstance3D" parent="." unique_id=1693665467]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -223.41647, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree378" type="MeshInstance3D" parent="." unique_id=1010524808]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree379" type="MeshInstance3D" parent="." unique_id=1182622092]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree380" type="MeshInstance3D" parent="." unique_id=570457225]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree381" type="MeshInstance3D" parent="." unique_id=421476919]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree382" type="MeshInstance3D" parent="." unique_id=1935003894]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree383" type="MeshInstance3D" parent="." unique_id=746331769]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree384" type="MeshInstance3D" parent="." unique_id=1102806434]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -226.3495, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree385" type="MeshInstance3D" parent="." unique_id=1467039839]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree386" type="MeshInstance3D" parent="." unique_id=2006248229]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -222.85457, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree387" type="MeshInstance3D" parent="." unique_id=1978387250]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.11302, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree388" type="MeshInstance3D" parent="." unique_id=1186003237]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -205.82202, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree389" type="MeshInstance3D" parent="." unique_id=1439384399]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -188.80838, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree390" type="MeshInstance3D" parent="." unique_id=680656074]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree391" type="MeshInstance3D" parent="." unique_id=2733480]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree392" type="MeshInstance3D" parent="." unique_id=1004856831]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree393" type="MeshInstance3D" parent="." unique_id=102083436]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -226.3495, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree394" type="MeshInstance3D" parent="." unique_id=164313783]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree395" type="MeshInstance3D" parent="." unique_id=1803811119]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -181.60349, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree396" type="MeshInstance3D" parent="." unique_id=1721719076]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree397" type="MeshInstance3D" parent="." unique_id=1390193281]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree398" type="MeshInstance3D" parent="." unique_id=1138074866]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree399" type="MeshInstance3D" parent="." unique_id=1945475275]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -169.65479, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree400" type="MeshInstance3D" parent="." unique_id=1624164221]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree401" type="MeshInstance3D" parent="." unique_id=2118379812]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree402" type="MeshInstance3D" parent="." unique_id=580104825]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -184.53651, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree403" type="MeshInstance3D" parent="." unique_id=237099085]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree404" type="MeshInstance3D" parent="." unique_id=618196533]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -182.16539, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree405" type="MeshInstance3D" parent="." unique_id=983761364]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree406" type="MeshInstance3D" parent="." unique_id=1683684680]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree407" type="MeshInstance3D" parent="." unique_id=152401795]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree408" type="MeshInstance3D" parent="." unique_id=1123584784]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree409" type="MeshInstance3D" parent="." unique_id=1501012733]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree410" type="MeshInstance3D" parent="." unique_id=2039688403]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree411" type="MeshInstance3D" parent="." unique_id=1061508885]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -184.53651, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree412" type="MeshInstance3D" parent="." unique_id=242775963]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree413" type="MeshInstance3D" parent="." unique_id=740636245]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -182.16539, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree414" type="MeshInstance3D" parent="." unique_id=540684697]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree415" type="MeshInstance3D" parent="." unique_id=341176692]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree416" type="MeshInstance3D" parent="." unique_id=77160959]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree417" type="MeshInstance3D" parent="." unique_id=1474710508]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree418" type="MeshInstance3D" parent="." unique_id=1406169695]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree419" type="MeshInstance3D" parent="." unique_id=893922671]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree420" type="MeshInstance3D" parent="." unique_id=1400118185]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -185.09842, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree421" type="MeshInstance3D" parent="." unique_id=607211776]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree422" type="MeshInstance3D" parent="." unique_id=768397606]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -181.60349, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree423" type="MeshInstance3D" parent="." unique_id=2049810884]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -179.86194, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree424" type="MeshInstance3D" parent="." unique_id=1485889328]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -164.57092, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree425" type="MeshInstance3D" parent="." unique_id=223838844]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -147.5573, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree426" type="MeshInstance3D" parent="." unique_id=878172467]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree427" type="MeshInstance3D" parent="." unique_id=397701921]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree428" type="MeshInstance3D" parent="." unique_id=1198953850]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree429" type="MeshInstance3D" parent="." unique_id=1229834790]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -185.09842, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree430" type="MeshInstance3D" parent="." unique_id=429119859]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree431" type="MeshInstance3D" parent="." unique_id=470824485]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.14001, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree432" type="MeshInstance3D" parent="." unique_id=1644411146]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree433" type="MeshInstance3D" parent="." unique_id=406631504]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree434" type="MeshInstance3D" parent="." unique_id=1404502857]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree435" type="MeshInstance3D" parent="." unique_id=1975850926]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.19132, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree436" type="MeshInstance3D" parent="." unique_id=2087165023]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree437" type="MeshInstance3D" parent="." unique_id=622203988]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree438" type="MeshInstance3D" parent="." unique_id=462229255]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.07306, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree439" type="MeshInstance3D" parent="." unique_id=496853564]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree440" type="MeshInstance3D" parent="." unique_id=1747986781]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.70193, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree441" type="MeshInstance3D" parent="." unique_id=694599156]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree442" type="MeshInstance3D" parent="." unique_id=402884115]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree443" type="MeshInstance3D" parent="." unique_id=2087195263]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree444" type="MeshInstance3D" parent="." unique_id=1868662831]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree445" type="MeshInstance3D" parent="." unique_id=899786197]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree446" type="MeshInstance3D" parent="." unique_id=554965906]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree447" type="MeshInstance3D" parent="." unique_id=121658197]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.07306, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree448" type="MeshInstance3D" parent="." unique_id=747593363]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree449" type="MeshInstance3D" parent="." unique_id=1958307904]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.70193, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree450" type="MeshInstance3D" parent="." unique_id=441095055]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree451" type="MeshInstance3D" parent="." unique_id=760241877]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree452" type="MeshInstance3D" parent="." unique_id=882611870]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree453" type="MeshInstance3D" parent="." unique_id=1247800379]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree454" type="MeshInstance3D" parent="." unique_id=231905867]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree455" type="MeshInstance3D" parent="." unique_id=1811086562]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree456" type="MeshInstance3D" parent="." unique_id=577611755]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.63496, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree457" type="MeshInstance3D" parent="." unique_id=1524018905]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree458" type="MeshInstance3D" parent="." unique_id=648858985]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.14001, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree459" type="MeshInstance3D" parent="." unique_id=1043117963]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.39847, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree460" type="MeshInstance3D" parent="." unique_id=826992496]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.10747, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree461" type="MeshInstance3D" parent="." unique_id=2450133]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.09383, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree462" type="MeshInstance3D" parent="." unique_id=1770408896]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree463" type="MeshInstance3D" parent="." unique_id=1078075726]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree464" type="MeshInstance3D" parent="." unique_id=88761790]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree465" type="MeshInstance3D" parent="." unique_id=1627243040]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.63496, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree466" type="MeshInstance3D" parent="." unique_id=713227988]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree467" type="MeshInstance3D" parent="." unique_id=2135203091]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -95.93614, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree468" type="MeshInstance3D" parent="." unique_id=1547358973]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree469" type="MeshInstance3D" parent="." unique_id=1701997241]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree470" type="MeshInstance3D" parent="." unique_id=453312141]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree471" type="MeshInstance3D" parent="." unique_id=780474569]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -83.98744, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree472" type="MeshInstance3D" parent="." unique_id=1146228969]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree473" type="MeshInstance3D" parent="." unique_id=1352366701]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree474" type="MeshInstance3D" parent="." unique_id=1194218913]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -98.86917, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree475" type="MeshInstance3D" parent="." unique_id=1815016351]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree476" type="MeshInstance3D" parent="." unique_id=624351773]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -96.49803, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree477" type="MeshInstance3D" parent="." unique_id=1788399167]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree478" type="MeshInstance3D" parent="." unique_id=171286967]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree479" type="MeshInstance3D" parent="." unique_id=2035799580]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree480" type="MeshInstance3D" parent="." unique_id=154795547]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree481" type="MeshInstance3D" parent="." unique_id=1739379388]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree482" type="MeshInstance3D" parent="." unique_id=2099281041]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree483" type="MeshInstance3D" parent="." unique_id=403804576]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -98.86917, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree484" type="MeshInstance3D" parent="." unique_id=309960053]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree485" type="MeshInstance3D" parent="." unique_id=1758017697]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -96.49803, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree486" type="MeshInstance3D" parent="." unique_id=717170367]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree487" type="MeshInstance3D" parent="." unique_id=794862375]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree488" type="MeshInstance3D" parent="." unique_id=651792326]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree489" type="MeshInstance3D" parent="." unique_id=229178402]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree490" type="MeshInstance3D" parent="." unique_id=1823595202]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree491" type="MeshInstance3D" parent="." unique_id=627572313]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree492" type="MeshInstance3D" parent="." unique_id=662198219]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -99.431076, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree493" type="MeshInstance3D" parent="." unique_id=1639190944]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree494" type="MeshInstance3D" parent="." unique_id=290018170]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -95.93614, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree495" type="MeshInstance3D" parent="." unique_id=1795871608]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.19458, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree496" type="MeshInstance3D" parent="." unique_id=501087676]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -78.90358, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree497" type="MeshInstance3D" parent="." unique_id=1719478678]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -61.88994, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree498" type="MeshInstance3D" parent="." unique_id=1434354213]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree499" type="MeshInstance3D" parent="." unique_id=294818953]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree500" type="MeshInstance3D" parent="." unique_id=1463467887]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree501" type="MeshInstance3D" parent="." unique_id=55894259]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -99.431076, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree502" type="MeshInstance3D" parent="." unique_id=142280294]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree503" type="MeshInstance3D" parent="." unique_id=1130262296]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.18724, 0.49998623, -424.92633)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree504" type="MeshInstance3D" parent="." unique_id=717375598]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -410.62473)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree505" type="MeshInstance3D" parent="." unique_id=821302347]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -416.331)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree506" type="MeshInstance3D" parent="." unique_id=901856760]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -426.0229)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree507" type="MeshInstance3D" parent="." unique_id=1066880353]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.23854, 0.49998623, -457.09406)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree508" type="MeshInstance3D" parent="." unique_id=523065321]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree509" type="MeshInstance3D" parent="." unique_id=1330330146]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -443.09488)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree510" type="MeshInstance3D" parent="." unique_id=1738535435]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.12027, 0.49998623, -451.3603)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree511" type="MeshInstance3D" parent="." unique_id=652984013]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -433.09253)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree512" type="MeshInstance3D" parent="." unique_id=41559925]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.74913, 0.49998623, -371.2879)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree513" type="MeshInstance3D" parent="." unique_id=363290982]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -356.9361)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree514" type="MeshInstance3D" parent="." unique_id=1112562685]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -362.6424)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree515" type="MeshInstance3D" parent="." unique_id=2050549293]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -372.3343)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree516" type="MeshInstance3D" parent="." unique_id=1733367254]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -403.45563)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree517" type="MeshInstance3D" parent="." unique_id=143760347]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree518" type="MeshInstance3D" parent="." unique_id=934031463]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -389.40625)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree519" type="MeshInstance3D" parent="." unique_id=1754902516]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.12027, 0.49998623, -397.6717)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree520" type="MeshInstance3D" parent="." unique_id=23999608]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -379.40393)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree521" type="MeshInstance3D" parent="." unique_id=1162249461]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.74913, 0.49998623, -314.4372)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree522" type="MeshInstance3D" parent="." unique_id=1855230913]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -300.08545)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree523" type="MeshInstance3D" parent="." unique_id=521776223]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -305.7917)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree524" type="MeshInstance3D" parent="." unique_id=1488947320]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -315.4836)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree525" type="MeshInstance3D" parent="." unique_id=1464641775]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -346.60492)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree526" type="MeshInstance3D" parent="." unique_id=33607861]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree527" type="MeshInstance3D" parent="." unique_id=834608847]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -332.5556)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree528" type="MeshInstance3D" parent="." unique_id=1743342100]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.682175, 0.49998623, -340.87122)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree529" type="MeshInstance3D" parent="." unique_id=318423997]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -322.55322)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree530" type="MeshInstance3D" parent="." unique_id=1881318766]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.18724, 0.49998623, -260.00568)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree531" type="MeshInstance3D" parent="." unique_id=1403039613]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -50.44568, 0.49998623, -245.65388)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree532" type="MeshInstance3D" parent="." unique_id=1646003953]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.15468, 0.49998623, -251.36015)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree533" type="MeshInstance3D" parent="." unique_id=1894156235]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.141037, 0.49998623, -261.05206)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree534" type="MeshInstance3D" parent="." unique_id=730978628]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -292.22357)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree535" type="MeshInstance3D" parent="." unique_id=1688370328]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree536" type="MeshInstance3D" parent="." unique_id=1489703285]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -278.17422)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree537" type="MeshInstance3D" parent="." unique_id=1181426790]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.682175, 0.49998623, -286.48984)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree538" type="MeshInstance3D" parent="." unique_id=1517947048]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -268.17188)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree539" type="MeshInstance3D" parent="." unique_id=1644887749]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -222.85457, 0.49998623, -204.53223)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree540" type="MeshInstance3D" parent="." unique_id=1770201065]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -190.23062)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree541" type="MeshInstance3D" parent="." unique_id=1830670596]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -195.93689)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree542" type="MeshInstance3D" parent="." unique_id=1478946628]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -205.62878)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree543" type="MeshInstance3D" parent="." unique_id=438632578]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -210.90587, 0.49998623, -236.69995)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree544" type="MeshInstance3D" parent="." unique_id=249296680]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree545" type="MeshInstance3D" parent="." unique_id=1195351732]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree546" type="MeshInstance3D" parent="." unique_id=1511964937]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -225.7876, 0.49998623, -230.96619)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree547" type="MeshInstance3D" parent="." unique_id=227269352]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -212.69843)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree548" type="MeshInstance3D" parent="." unique_id=2029961761]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -223.41647, 0.49998623, -150.8938)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree549" type="MeshInstance3D" parent="." unique_id=369140232]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -136.54199)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree550" type="MeshInstance3D" parent="." unique_id=1468345435]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -142.24829)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree551" type="MeshInstance3D" parent="." unique_id=1378036847]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -151.94019)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree552" type="MeshInstance3D" parent="." unique_id=253352950]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -183.06152)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree553" type="MeshInstance3D" parent="." unique_id=1583402482]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree554" type="MeshInstance3D" parent="." unique_id=637916497]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree555" type="MeshInstance3D" parent="." unique_id=2049126906]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -159.00983)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree556" type="MeshInstance3D" parent="." unique_id=1501652109]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -223.41647, 0.49998623, -94.04309)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree557" type="MeshInstance3D" parent="." unique_id=1505565070]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.67493, 0.49998623, -79.691345)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree558" type="MeshInstance3D" parent="." unique_id=358460603]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -206.38391, 0.49998623, -85.39758)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree559" type="MeshInstance3D" parent="." unique_id=293874866]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -189.37029, 0.49998623, -95.08951)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree560" type="MeshInstance3D" parent="." unique_id=2083476677]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -126.210815)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree561" type="MeshInstance3D" parent="." unique_id=2073676521]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree562" type="MeshInstance3D" parent="." unique_id=1593853889]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree563" type="MeshInstance3D" parent="." unique_id=1934701798]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -226.3495, 0.49998623, -120.47711)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree564" type="MeshInstance3D" parent="." unique_id=1888832265]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -102.15912)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree565" type="MeshInstance3D" parent="." unique_id=1095899171]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -222.85457, 0.49998623, -39.611572)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree566" type="MeshInstance3D" parent="." unique_id=739398157]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -221.11302, 0.49998623, -25.25978)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree567" type="MeshInstance3D" parent="." unique_id=1803065422]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -205.82202, 0.49998623, -30.96605)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree568" type="MeshInstance3D" parent="." unique_id=950619402]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -188.80838, 0.49998623, -40.65796)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree569" type="MeshInstance3D" parent="." unique_id=1466278182]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -211.46777, 0.49998623, -71.82947)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree570" type="MeshInstance3D" parent="." unique_id=1967301874]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -194.7528, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree571" type="MeshInstance3D" parent="." unique_id=1103157682]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -209.20421, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree572" type="MeshInstance3D" parent="." unique_id=2059160469]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -226.3495, 0.49998623, -66.09573)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree573" type="MeshInstance3D" parent="." unique_id=2075722305]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -215.26561, 0.49998623, -47.77777)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree574" type="MeshInstance3D" parent="." unique_id=168440355]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -181.60349, 0.49998623, -204.53223)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree575" type="MeshInstance3D" parent="." unique_id=1719925874]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -190.23062)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree576" type="MeshInstance3D" parent="." unique_id=1764785762]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -195.93689)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree577" type="MeshInstance3D" parent="." unique_id=370159178]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -205.62878)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree578" type="MeshInstance3D" parent="." unique_id=1390241717]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -169.65479, 0.49998623, -236.69995)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree579" type="MeshInstance3D" parent="." unique_id=1988075302]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree580" type="MeshInstance3D" parent="." unique_id=1419075287]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree581" type="MeshInstance3D" parent="." unique_id=1892918537]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -184.53651, 0.49998623, -230.96619)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree582" type="MeshInstance3D" parent="." unique_id=987483006]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -212.69843)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree583" type="MeshInstance3D" parent="." unique_id=919362740]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -182.16539, 0.49998623, -150.8938)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree584" type="MeshInstance3D" parent="." unique_id=1552789197]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -136.54199)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree585" type="MeshInstance3D" parent="." unique_id=1997043317]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -142.24829)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree586" type="MeshInstance3D" parent="." unique_id=821408349]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -151.94019)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree587" type="MeshInstance3D" parent="." unique_id=1538795278]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -183.06152)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree588" type="MeshInstance3D" parent="." unique_id=1055849085]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree589" type="MeshInstance3D" parent="." unique_id=1001084221]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree590" type="MeshInstance3D" parent="." unique_id=158687584]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -184.53651, 0.49998623, -177.27759)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree591" type="MeshInstance3D" parent="." unique_id=495862553]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -159.00983)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree592" type="MeshInstance3D" parent="." unique_id=1253269170]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -182.16539, 0.49998623, -94.04309)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree593" type="MeshInstance3D" parent="." unique_id=2063840397]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -180.42384, 0.49998623, -79.691345)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree594" type="MeshInstance3D" parent="." unique_id=502116379]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -165.13284, 0.49998623, -85.39758)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree595" type="MeshInstance3D" parent="." unique_id=1702378623]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -148.1192, 0.49998623, -95.08951)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree596" type="MeshInstance3D" parent="." unique_id=665748255]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -126.210815)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree597" type="MeshInstance3D" parent="." unique_id=1090303860]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree598" type="MeshInstance3D" parent="." unique_id=1209317156]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree599" type="MeshInstance3D" parent="." unique_id=273639166]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -185.09842, 0.49998623, -120.47711)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree600" type="MeshInstance3D" parent="." unique_id=390416058]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -102.15912)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree601" type="MeshInstance3D" parent="." unique_id=67323337]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -181.60349, 0.49998623, -39.611572)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree602" type="MeshInstance3D" parent="." unique_id=1549437832]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -179.86194, 0.49998623, -25.25978)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree603" type="MeshInstance3D" parent="." unique_id=1107534912]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -164.57092, 0.49998623, -30.96605)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree604" type="MeshInstance3D" parent="." unique_id=420329393]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -147.5573, 0.49998623, -40.65796)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree605" type="MeshInstance3D" parent="." unique_id=724841923]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -170.21669, 0.49998623, -71.82947)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree606" type="MeshInstance3D" parent="." unique_id=2034358340]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -153.50172, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree607" type="MeshInstance3D" parent="." unique_id=181234042]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -167.95313, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree608" type="MeshInstance3D" parent="." unique_id=1426015569]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -185.09842, 0.49998623, -66.09573)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree609" type="MeshInstance3D" parent="." unique_id=973708817]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -174.01453, 0.49998623, -47.77777)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree610" type="MeshInstance3D" parent="." unique_id=189156760]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.14001, 0.49998623, -204.53223)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree611" type="MeshInstance3D" parent="." unique_id=335831568]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -190.23062)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree612" type="MeshInstance3D" parent="." unique_id=1717459760]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -195.93689)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree613" type="MeshInstance3D" parent="." unique_id=547029916]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -205.62878)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree614" type="MeshInstance3D" parent="." unique_id=377377236]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.19132, 0.49998623, -236.69995)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree615" type="MeshInstance3D" parent="." unique_id=1634109283]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree616" type="MeshInstance3D" parent="." unique_id=539795613]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree617" type="MeshInstance3D" parent="." unique_id=497348454]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.07306, 0.49998623, -230.96619)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree618" type="MeshInstance3D" parent="." unique_id=1442704342]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -212.69843)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree619" type="MeshInstance3D" parent="." unique_id=606681335]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.70193, 0.49998623, -150.8938)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree620" type="MeshInstance3D" parent="." unique_id=1106374996]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -136.54199)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree621" type="MeshInstance3D" parent="." unique_id=512348320]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -142.24829)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree622" type="MeshInstance3D" parent="." unique_id=588857242]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -151.94019)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree623" type="MeshInstance3D" parent="." unique_id=2031005701]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -183.06152)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree624" type="MeshInstance3D" parent="." unique_id=463487584]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree625" type="MeshInstance3D" parent="." unique_id=758845316]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree626" type="MeshInstance3D" parent="." unique_id=666998120]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.07306, 0.49998623, -177.27759)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree627" type="MeshInstance3D" parent="." unique_id=1211714899]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -159.00983)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree628" type="MeshInstance3D" parent="." unique_id=972194887]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.70193, 0.49998623, -94.04309)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree629" type="MeshInstance3D" parent="." unique_id=535801150]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.96037, 0.49998623, -79.691345)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree630" type="MeshInstance3D" parent="." unique_id=1183827940]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.66937, 0.49998623, -85.39758)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree631" type="MeshInstance3D" parent="." unique_id=1345615549]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.65575, 0.49998623, -95.08951)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree632" type="MeshInstance3D" parent="." unique_id=1724550260]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -126.210815)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree633" type="MeshInstance3D" parent="." unique_id=1113230171]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree634" type="MeshInstance3D" parent="." unique_id=1195000170]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree635" type="MeshInstance3D" parent="." unique_id=145566608]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.63496, 0.49998623, -120.47711)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree636" type="MeshInstance3D" parent="." unique_id=1102108327]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -102.15912)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree637" type="MeshInstance3D" parent="." unique_id=1951427998]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -138.14001, 0.49998623, -39.611572)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree638" type="MeshInstance3D" parent="." unique_id=1687075166]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -136.39847, 0.49998623, -25.25978)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree639" type="MeshInstance3D" parent="." unique_id=1570636183]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -121.10747, 0.49998623, -30.96605)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree640" type="MeshInstance3D" parent="." unique_id=170115119]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -104.09383, 0.49998623, -40.65796)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree641" type="MeshInstance3D" parent="." unique_id=70837512]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -126.75323, 0.49998623, -71.82947)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree642" type="MeshInstance3D" parent="." unique_id=2077942386]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -110.03825, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree643" type="MeshInstance3D" parent="." unique_id=220365248]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -124.48966, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree644" type="MeshInstance3D" parent="." unique_id=1951947158]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -141.63496, 0.49998623, -66.09573)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree645" type="MeshInstance3D" parent="." unique_id=687828535]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -130.55106, 0.49998623, -47.77777)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree646" type="MeshInstance3D" parent="." unique_id=1849853561]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -95.93614, 0.49998623, -204.53223)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree647" type="MeshInstance3D" parent="." unique_id=1144534412]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -190.23062)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree648" type="MeshInstance3D" parent="." unique_id=390373882]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -195.93689)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree649" type="MeshInstance3D" parent="." unique_id=91005968]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -205.62878)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree650" type="MeshInstance3D" parent="." unique_id=2095549271]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -83.98744, 0.49998623, -236.69995)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree651" type="MeshInstance3D" parent="." unique_id=1014235370]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree652" type="MeshInstance3D" parent="." unique_id=224763701]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree653" type="MeshInstance3D" parent="." unique_id=327970234]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -98.86917, 0.49998623, -230.96619)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree654" type="MeshInstance3D" parent="." unique_id=360476434]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -212.69843)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree655" type="MeshInstance3D" parent="." unique_id=1842384421]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -96.49803, 0.49998623, -150.8938)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree656" type="MeshInstance3D" parent="." unique_id=1707987267]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -136.54199)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree657" type="MeshInstance3D" parent="." unique_id=1228544792]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -142.24829)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree658" type="MeshInstance3D" parent="." unique_id=1670440846]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -151.94019)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree659" type="MeshInstance3D" parent="." unique_id=232196307]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -183.06152)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree660" type="MeshInstance3D" parent="." unique_id=1544598072]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree661" type="MeshInstance3D" parent="." unique_id=759548016]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree662" type="MeshInstance3D" parent="." unique_id=1627919649]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -98.86917, 0.49998623, -177.27759)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree663" type="MeshInstance3D" parent="." unique_id=1628000209]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -159.00983)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree664" type="MeshInstance3D" parent="." unique_id=1837921062]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -96.49803, 0.49998623, -94.04309)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree665" type="MeshInstance3D" parent="." unique_id=1797817422]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.756485, 0.49998623, -79.691345)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree666" type="MeshInstance3D" parent="." unique_id=2144576419]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -79.465485, 0.49998623, -85.39758)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree667" type="MeshInstance3D" parent="." unique_id=665373024]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -62.45186, 0.49998623, -95.08951)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree668" type="MeshInstance3D" parent="." unique_id=692514789]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -126.210815)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree669" type="MeshInstance3D" parent="." unique_id=555994960]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree670" type="MeshInstance3D" parent="." unique_id=451393236]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree671" type="MeshInstance3D" parent="." unique_id=1717011969]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -99.431076, 0.49998623, -120.47711)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree672" type="MeshInstance3D" parent="." unique_id=1295667757]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -102.15912)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree673" type="MeshInstance3D" parent="." unique_id=1843411679]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -95.93614, 0.49998623, -39.611572)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree674" type="MeshInstance3D" parent="." unique_id=949506093]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -94.19458, 0.49998623, -25.25978)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree675" type="MeshInstance3D" parent="." unique_id=160067833]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -78.90358, 0.49998623, -30.96605)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree676" type="MeshInstance3D" parent="." unique_id=236491290]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -61.88994, 0.49998623, -40.65796)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree677" type="MeshInstance3D" parent="." unique_id=2014313174]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -84.54933, 0.49998623, -71.82947)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree678" type="MeshInstance3D" parent="." unique_id=442593179]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -67.834366, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree679" type="MeshInstance3D" parent="." unique_id=100120538]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -82.28578, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree680" type="MeshInstance3D" parent="." unique_id=1933538989]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -99.431076, 0.49998623, -66.09573)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree681" type="MeshInstance3D" parent="." unique_id=1273605455]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -88.34718, 0.49998623, -47.77777)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree682" type="MeshInstance3D" parent="." unique_id=1898089265]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.18724, 0.49998623, -204.53223)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree683" type="MeshInstance3D" parent="." unique_id=1567968248]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -190.23062)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree684" type="MeshInstance3D" parent="." unique_id=1181261927]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -195.93689)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree685" type="MeshInstance3D" parent="." unique_id=104036993]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -205.62878)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree686" type="MeshInstance3D" parent="." unique_id=1823385806]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.23854, 0.49998623, -236.69995)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree687" type="MeshInstance3D" parent="." unique_id=97793589]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree688" type="MeshInstance3D" parent="." unique_id=977082473]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -222.70078)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree689" type="MeshInstance3D" parent="." unique_id=1739900280]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.12027, 0.49998623, -230.96619)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree690" type="MeshInstance3D" parent="." unique_id=796167740]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -212.69843)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree691" type="MeshInstance3D" parent="." unique_id=18984087]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.74913, 0.49998623, -150.8938)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree692" type="MeshInstance3D" parent="." unique_id=1165610775]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -136.54199)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree693" type="MeshInstance3D" parent="." unique_id=36159505]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -142.24829)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree694" type="MeshInstance3D" parent="." unique_id=693024421]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -151.94019)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree695" type="MeshInstance3D" parent="." unique_id=1317678661]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -183.06152)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree696" type="MeshInstance3D" parent="." unique_id=64112872]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree697" type="MeshInstance3D" parent="." unique_id=1885206391]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -169.01215)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree698" type="MeshInstance3D" parent="." unique_id=1434895291]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.12027, 0.49998623, -177.27759)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree699" type="MeshInstance3D" parent="." unique_id=149914965]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -159.00983)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree700" type="MeshInstance3D" parent="." unique_id=973783642]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.74913, 0.49998623, -94.04309)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree701" type="MeshInstance3D" parent="." unique_id=2057223055]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -51.007584, 0.49998623, -79.691345)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree702" type="MeshInstance3D" parent="." unique_id=2019773846]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.716583, 0.49998623, -85.39758)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree703" type="MeshInstance3D" parent="." unique_id=228215790]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.702957, 0.49998623, -95.08951)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree704" type="MeshInstance3D" parent="." unique_id=1688331142]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -126.210815)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree705" type="MeshInstance3D" parent="." unique_id=88838315]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree706" type="MeshInstance3D" parent="." unique_id=2073163092]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -112.1615)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree707" type="MeshInstance3D" parent="." unique_id=2096994440]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.682175, 0.49998623, -120.47711)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree708" type="MeshInstance3D" parent="." unique_id=598396143]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -102.15912)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree709" type="MeshInstance3D" parent="." unique_id=1930843511]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -52.18724, 0.49998623, -39.611572)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree710" type="MeshInstance3D" parent="." unique_id=1225517142]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -50.44568, 0.49998623, -25.25978)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree711" type="MeshInstance3D" parent="." unique_id=331259986]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -35.15468, 0.49998623, -30.96605)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree712" type="MeshInstance3D" parent="." unique_id=1131844619]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -18.141037, 0.49998623, -40.65796)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree713" type="MeshInstance3D" parent="." unique_id=782876641]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -40.80043, 0.49998623, -71.82947)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree714" type="MeshInstance3D" parent="." unique_id=344435948]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -24.085464, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree715" type="MeshInstance3D" parent="." unique_id=41651461]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -38.53688, 0.49998623, -57.78012)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree716" type="MeshInstance3D" parent="." unique_id=58828310]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -55.682175, 0.49998623, -66.09573)
+mesh = ExtResource("1_lptf4")
+
+[node name="Tree717" type="MeshInstance3D" parent="." unique_id=2091265864]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -44.59828, 0.49998623, -47.77777)
+mesh = ExtResource("1_lptf4")
