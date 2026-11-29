@@ -4,6 +4,7 @@ extends Control
 
 func _ready() -> void:
 	player.hide()
+	global.nb_of_deaths = 0
 
 func _on_play_pressed() -> void:
 	global.player_reset(player)

@@ -61,12 +61,12 @@ environment = SubResource("Environment_5vw27")
 player = NodePath("../../ProtoController")
 
 [node name="HUD" parent="MenuLayer" unique_id=1057242337 instance=ExtResource("8_5vw27")]
-
-[node name="VictoryLayer" type="CanvasLayer" parent="." unique_id=675779456]
-
-[node name="Victory" parent="VictoryLayer" unique_id=621653674 node_paths=PackedStringArray("menu_control") instance=ExtResource("5_dg77c")]
 visible = false
-menu_control = NodePath("../../MenuLayer/MainMenu")
+
+[node name="Victory" parent="MenuLayer" unique_id=621653674 node_paths=PackedStringArray("main_menu", "player") instance=ExtResource("5_dg77c")]
+visible = false
+main_menu = NodePath("../MainMenu")
+player = NodePath("../../ProtoController")
 
 [node name="Sun" type="DirectionalLight3D" parent="." unique_id=195421152]
 transform = Transform3D(-0.7771459, 0.62932044, 2.750847e-08, 0, -4.371139e-08, 1, 0.62932044, 0.7771459, 3.3970128e-08, 0, 0, 0)
@@ -121,10 +121,12 @@ transform = Transform3D(0.04525712, 0, -2.3145578, 0, 2.315, 0, 2.3145578, 0, 0.
 [node name="LongObstacle2" parent="." unique_id=880143897 instance=ExtResource("7_kek77")]
 transform = Transform3D(-0.017301567, 0, -3.528958, 0, 3.5290005, 0, 3.528958, 0, -0.017301567, 4.7346706, -0.22811617, -94.64289)
 
-[node name="ProtoController" parent="." unique_id=1469363307 node_paths=PackedStringArray("victory_control") instance=ExtResource("1_ig7tw")]
+[node name="ProtoController" parent="." unique_id=1469363307 node_paths=PackedStringArray("victory_control", "main_menu", "hud") instance=ExtResource("1_ig7tw")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.920414, -210.34668)
 visible = false
-victory_control = NodePath("../VictoryLayer/Victory")
+victory_control = NodePath("../MenuLayer/Victory")
+main_menu = NodePath("../MenuLayer/MainMenu")
+hud = NodePath("../MenuLayer/HUD")
 
 [node name="Victory" parent="." unique_id=267131185 instance=ExtResource("11_efxa6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, -13.429681)

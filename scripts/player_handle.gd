@@ -5,6 +5,8 @@ const SPEED = 20.0
 const JUMP_VELOCITY = 4.5
 
 @export var victory_control: Control
+@export var main_menu: Control
+@export var hud: Control
 
 
 func _physics_process(delta: float) -> void:
@@ -42,3 +44,5 @@ func _physics_process(delta: float) -> void:
 
 		if body.is_in_group("victory"):
 			victory_control.show()
+			main_menu.hide()
+			hud.hide()

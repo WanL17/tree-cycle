@@ -14,12 +14,20 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ohfui")
 
-[node name="PlayAgain" type="Button" parent="." unique_id=67585949]
+[node name="Quit" type="Button" parent="." unique_id=67585949]
 layout_mode = 0
 offset_left = 417.0
 offset_top = 460.0
 offset_right = 752.0
 offset_bottom = 542.0
+text = "Quit"
+
+[node name="PlayAgain" type="Button" parent="." unique_id=1098148413]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 357.0
+offset_right = 754.0
+offset_bottom = 439.0
 text = "Play again"
 
 [node name="Label" type="Label" parent="." unique_id=341967865]
@@ -33,4 +41,5 @@ label_settings = SubResource("LabelSettings_4npm0")
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
 [connection signal="pressed" from="PlayAgain" to="." method="_on_play_again_pressed"]
