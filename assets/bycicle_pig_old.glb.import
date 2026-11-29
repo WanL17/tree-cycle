@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://ct1yy4urplx5a"
-path="res://.godot/imported/bycicle_pig_old.glb-df7425e1986ce2fdbba2e999e8a27230.scn"
+path="res://.godot/imported/bycicle_pig_old.glb-9e8219822b4ed60afbc52af10aa56cf1.scn"
 
 [deps]
 
-source_file="res://bycicle_pig_old.glb"
-dest_files=["res://.godot/imported/bycicle_pig_old.glb-df7425e1986ce2fdbba2e999e8a27230.scn"]
+source_file="res://assets/bycicle_pig_old.glb"
+dest_files=["res://.godot/imported/bycicle_pig_old.glb-9e8219822b4ed60afbc52af10aa56cf1.scn"]
 
 [params]
 

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxtdeycjmktxe"
-path.s3tc="res://.godot/imported/bycicle_pig_old_Character_Killer_05.png-886d9e3028dd59fd6e74a967cf2b2efe.s3tc.ctex"
+path.s3tc="res://.godot/imported/bycicle_pig_old_Character_Killer_05.png-02e5918b82be56a9fe2cb6a3ea0fdc54.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://bycicle_pig_old_Character_Killer_05.png"
-dest_files=["res://.godot/imported/bycicle_pig_old_Character_Killer_05.png-886d9e3028dd59fd6e74a967cf2b2efe.s3tc.ctex"]
+source_file="res://assets/bycicle_pig_old_Character_Killer_05.png"
+dest_files=["res://.godot/imported/bycicle_pig_old_Character_Killer_05.png-02e5918b82be56a9fe2cb6a3ea0fdc54.s3tc.ctex"]
 
 [params]
 
