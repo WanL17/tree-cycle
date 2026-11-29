@@ -4,24 +4,19 @@
 [ext_resource type="ArrayMesh" uid="uid://dda6mpevu30hk" path="res://assets/bycicle/bycicle.tres" id="2_wr06p"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_4npm0"]
-size = Vector3(2.960266, 6.2445774, 11.248276)
-
-[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_wr06p"]
-properties/0/path = NodePath(".:position")
-properties/0/spawn = true
-properties/0/replication_mode = 1
+size = Vector3(1.3056221, 6.2445774, 10.650017)
 
 [node name="ProtoController" type="CharacterBody3D" unique_id=1469363307]
 floor_max_angle = 3.1415927
 script = ExtResource("1_wr06p")
 
 [node name="Mesh" type="MeshInstance3D" parent="." unique_id=180721923]
-transform = Transform3D(-1.5298985e-09, -0.035, 1.5298985e-09, 0, -1.5298985e-09, -0.035, 0.035, -1.5298985e-09, 6.687399e-17, 0, 0, 0)
+transform = Transform3D(-1.3113416e-09, -0.03, 1.3113416e-09, 0, -1.3113416e-09, -0.03, 0.03, -1.3113416e-09, 5.7320566e-17, 0, 0, 0)
 cast_shadow = 0
 mesh = ExtResource("2_wr06p")
 
 [node name="Collider" type="CollisionShape3D" parent="." unique_id=2011169500]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4314232, 0.9951763)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38360023, 1.4314232, 1.2943058)
 shape = SubResource("BoxShape3D_4npm0")
 
 [node name="Head" type="Node3D" parent="." unique_id=2071127938]
@@ -29,8 +24,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
 
 [node name="Main Camera" type="Camera3D" parent="Head" unique_id=1500104579]
 transform = Transform3D(1, 0, 0, 0, 0.9446176, 0.32817292, 0, -0.32817292, 0.9446176, 0, 10.162391, 15.808804)
-
-[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=877258647]
-replication_config = SubResource("SceneReplicationConfig_wr06p")
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]
