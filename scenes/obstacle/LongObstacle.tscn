@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cidvdbuv67k70"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lgifs"]
+size = Vector3(9.19458, 0.57373047, 4.9139404)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4npm0"]
+size = Vector3(9.19458, 0.57373047, 4.9139404)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mcxcr"]
+albedo_color = Color(0, 0.11764706, 1, 1)
+
+[node name="LongObstacle" type="Node3D" unique_id=1892760601]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=535046927 groups=["obstacle"]]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=659248019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3140999, 0.048099637, -0.07853985)
+shape = SubResource("BoxShape3D_lgifs")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=831140120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3140999, 0.048099637, -0.07853985)
+mesh = SubResource("BoxMesh_4npm0")
+surface_material_override/0 = SubResource("StandardMaterial3D_mcxcr")

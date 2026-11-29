@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b7p1vsww1kjne" path="res://scenes/obstacle/obstacle.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://d1dxixorrn5ss" path="res://scenes/terrain/grass.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cjet7fdmemhe4" path="res://scenes/terrain/environment.tscn" id="4_kek77"]
+[ext_resource type="PackedScene" uid="uid://cidvdbuv67k70" path="res://scenes/obstacle/LongObstacle.tscn" id="7_kek77"]
 [ext_resource type="PackedScene" uid="uid://ced4ibmga0v2f" path="res://scripts/hud.tscn" id="8_5vw27"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
@@ -103,6 +104,12 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 13.831198, 9.125862, -197.
 
 [node name="Obstacle2" parent="." unique_id=332178915 instance=ExtResource("3_h2yge")]
 transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 3.0535812, 18.316364, -166.01357)
+
+[node name="LongObstacle" parent="." unique_id=1892760601 instance=ExtResource("7_kek77")]
+transform = Transform3D(0.04525712, 0, -2.3145578, 0, 2.315, 0, 2.3145578, 0, 0.04525712, -7.639806, -0.068813324, -128.796)
+
+[node name="LongObstacle2" parent="." unique_id=880143897 instance=ExtResource("7_kek77")]
+transform = Transform3D(-0.017301567, 0, -3.528958, 0, 3.5290005, 0, 3.528958, 0, -0.017301567, 4.7346706, -0.22811617, -94.64289)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=18249617]
 
