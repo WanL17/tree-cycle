@@ -1,4 +1,4 @@
-# Shitpost Jam (temporary)
+# Tree-Cycle Jam (temporary)
 
 ## ToDo
 
@@ -7,5 +7,5 @@
 - [x] Multiplayer system (only local)
 - [ ] Menu
 - [ ] Sounds
-- [ ] Find a good Title
+- [x] Find a good Title (just a title not good)
 - [x] Create and add obstacles (script + meshes)
