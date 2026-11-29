@@ -18,9 +18,11 @@ func _physics_process(delta: float) -> void:
 			rotate_y(rotate_dir * delta)
 		else:
 			rotate_y(rotate_dir * delta * (-1))
+		var current_y = velocity.y 
 		velocity = -transform.basis.z * SPEED * throttle_dir
+		velocity.y = current_y
 	else:
-		velocity = Vector3(0, 0, 0)
+		velocity = Vector3(0, velocity.y, 0)
 	
 	move_and_slide()
 	for index in get_slide_collision_count():
