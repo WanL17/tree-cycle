@@ -6,7 +6,7 @@ extends Control
 func _on_play_again_pressed() -> void:
 	main_menu.show()
 	self.hide()
-	player.position = global.base_position
+	global.player_reset(player)
 	player.hide()
 
 func _on_quit_pressed() -> void:

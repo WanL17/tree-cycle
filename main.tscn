@@ -14,6 +14,10 @@
 [ext_resource type="ArrayMesh" uid="uid://ovo8totc8rs1" path="res://assets/rocks/rock2.tres" id="9_efxa6"]
 [ext_resource type="PackedScene" uid="uid://cjxlxkfr345nq" path="res://scenes/victory.tscn" id="11_efxa6"]
 [ext_resource type="AudioStream" uid="uid://b6v0i4n4ncm6a" path="res://assets/music.mp3" id="14_w48qg"]
+[ext_resource type="AudioStream" uid="uid://bhjipj78s1m8d" path="res://assets/Victory.mp3" id="15_vivmo"]
+[ext_resource type="AudioStream" uid="uid://ijvksechdsbo" path="res://assets/Boing.mp3" id="16_074og"]
+[ext_resource type="AudioStream" uid="uid://bxokp1cka2pbt" path="res://assets/Plouf.mp3" id="17_cegan"]
+[ext_resource type="AudioStream" uid="uid://cn1xcrkq6dki8" path="res://assets/Falling.mp3" id="18_82xsv"]
 
 [sub_resource type="Shader" id="Shader_lquwl"]
 code = "
@@ -121,12 +125,16 @@ transform = Transform3D(0.04525712, 0, -2.3145578, 0, 2.315, 0, 2.3145578, 0, 0.
 [node name="LongObstacle2" parent="." unique_id=880143897 instance=ExtResource("7_kek77")]
 transform = Transform3D(-0.017301567, 0, -3.528958, 0, 3.5290005, 0, 3.528958, 0, -0.017301567, 4.7346706, -0.22811617, -94.64289)
 
-[node name="ProtoController" parent="." unique_id=1469363307 node_paths=PackedStringArray("victory_control", "main_menu", "hud") instance=ExtResource("1_ig7tw")]
+[node name="ProtoController" parent="." unique_id=1469363307 node_paths=PackedStringArray("victory_control", "main_menu", "hud", "victory_sound", "fall_sound", "drown_sound", "hit_sound") instance=ExtResource("1_ig7tw")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0.920414, -210.34668)
 visible = false
 victory_control = NodePath("../MenuLayer/Victory")
 main_menu = NodePath("../MenuLayer/MainMenu")
 hud = NodePath("../MenuLayer/HUD")
+victory_sound = NodePath("../VictorySound")
+fall_sound = NodePath("../FallSound")
+drown_sound = NodePath("../DrownSound")
+hit_sound = NodePath("../HitSound")
 
 [node name="Victory" parent="." unique_id=267131185 instance=ExtResource("11_efxa6")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, -13.429681)
@@ -134,6 +142,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7661171, 3.4212444, -13.42
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=425542036]
 stream = ExtResource("14_w48qg")
 autoplay = true
+
+[node name="VictorySound" type="AudioStreamPlayer" parent="." unique_id=719193152]
+stream = ExtResource("15_vivmo")
+
+[node name="HitSound" type="AudioStreamPlayer" parent="." unique_id=341108714]
+stream = ExtResource("16_074og")
+
+[node name="DrownSound" type="AudioStreamPlayer" parent="." unique_id=1309943495]
+stream = ExtResource("17_cegan")
+
+[node name="FallSound" type="AudioStreamPlayer" parent="." unique_id=543921831]
+stream = ExtResource("18_82xsv")
 
 [editable path="Road"]
 [editable path="Obstacle"]
