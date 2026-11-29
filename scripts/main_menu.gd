@@ -9,6 +9,7 @@ func _ready() -> void:
 func _on_play_pressed() -> void:
 	global.player_reset(player)
 	player.show()
+	$"../HUD".show()
 	self.hide()
 
 func _on_quit_pressed() -> void:
